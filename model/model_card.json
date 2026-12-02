@@ -1,0 +1,17 @@
+{
+  "team": "PC12-Inyectado",
+  "station": "PC12",
+  "service_version": "1.0.0",
+  "mode": "a",
+  "model_name": "dummy-brillo",
+  "model_version": "v0",
+  "data_version": "sin-datos",
+  "classes": ["OK", "DEFECTO"],
+  "threshold": 0.5,
+  "review_band": [0.4, 0.6],
+  "metrics": {
+    "recall_defecto": 0.0,
+    "precision_defecto": 0.0,
+    "n_test_machetes": 0
+  }
+}

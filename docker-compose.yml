@@ -1,0 +1,24 @@
+services:
+  api:
+    build: .
+    environment:
+      API_USER: ${API_USER}
+      API_PASS: ${API_PASS}
+      PREDICTOR: ${PREDICTOR}
+      TEAM_NAME: equipo02
+      STATION: PC12
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./logs:/app/logs
+    restart: unless-stopped
+
+  tunnel:
+    image: ngrok/ngrok:latest
+    command: http --url=${NGROK_DOMAIN} api:8000
+    environment:
+      NGROK_AUTHTOKEN: ${NGROK_AUTHTOKEN}
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped

@@ -1,0 +1,6 @@
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+python-multipart==0.0.34
+pillow==13.0.0
+pydantic==2.14.4
+# numpy y onnxruntime los agrega Elena junto con el modelo real

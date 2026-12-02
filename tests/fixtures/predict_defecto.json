@@ -1,0 +1,10 @@
+{
+  "verdict": "DEFECTO",
+  "confidence": 0.87,
+  "mode": "b",
+  "detections": [
+    { "bbox": [412, 130, 96, 54], "score": 0.87 }
+  ],
+  "image_size": [1280, 720],
+  "inference_ms": 34.6
+}

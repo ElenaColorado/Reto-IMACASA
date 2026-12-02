@@ -1,0 +1,16 @@
+.git
+.venv
+.env
+logs
+data
+ui
+docs
+tests
+scripts
+fixtures
+evidence
+src
+models
+checkpoints
+outputs
+**/__pycache__

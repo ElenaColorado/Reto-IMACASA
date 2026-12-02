@@ -1,0 +1,7 @@
+{
+  "verdict": "OK",
+  "confidence": 0.91,
+  "mode": "a",
+  "image_size": [640, 480],
+  "inference_ms": 12.3
+}
