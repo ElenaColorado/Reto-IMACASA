@@ -247,3 +247,7 @@ logs/*
 .dvc/cache/
 .dvc/config.local
 
+# Interfaz React
+ui/node_modules/
+ui/dist/
+
