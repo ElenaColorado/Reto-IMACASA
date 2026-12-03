@@ -247,3 +247,6 @@ logs/*
 .dvc/cache/
 .dvc/config.local
 
+
+# Pesos preentrenados de YOLO
+/*.pt

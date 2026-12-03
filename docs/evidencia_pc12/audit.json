@@ -1,0 +1,30 @@
+{
+  "session_sha256": "7cf2f18e32d9448051a18a3475c1c9c8ccdd21c429bfeb3a715a4aab8c74d4fb",
+  "reviewed": 506,
+  "states": {
+    "DEFECTO": 359,
+    "OK": 142,
+    "DUDOSO": 5
+  },
+  "accepted": 501,
+  "duplicates_excluded": [],
+  "splits": {
+    "train": {
+      "OK": 102,
+      "DEFECTO": 350,
+      "cajas": 447
+    },
+    "val": {
+      "OK": 40,
+      "DEFECTO": 9,
+      "cajas": 15
+    }
+  },
+  "groups": {
+    "train": 49,
+    "val": 6
+  },
+  "boxes_short_side_under_8px_at_960": {},
+  "test_reserved": 42,
+  "preprocessing": "EXIF RGB, full image, longest side <=1920; normalized boxes"
+}

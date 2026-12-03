@@ -1,0 +1,25 @@
+{
+  "model_sha256": "d50b9db3684144e2c14e3ed7b6ad7baaea5dac64054803e547d9d6c6273cf557",
+  "reference": "Etiquetas preliminares V1 asistidas por IA, no revisadas por humano ni certificadas QA. JPEG de imagen completa, no ROI. Grupos fisicos provisionales.",
+  "n_images": 42,
+  "n_groups": 5,
+  "median_api_inference_ms": 344.75,
+  "metrics": {
+    "threshold": 0.2,
+    "TP": 5,
+    "FP": 19,
+    "TN": 18,
+    "FN": 0,
+    "image_precision": 0.20833333333333334,
+    "image_recall": 1.0,
+    "image_F2": 0.5681818181818182,
+    "box_TP": 0,
+    "box_FP": 31,
+    "box_FN": 5,
+    "box_precision": 0.0,
+    "box_recall": 0.0,
+    "box_F1": 0.0,
+    "box_F2": 0.0,
+    "accuracy": 0.5476190476190477
+  }
+}

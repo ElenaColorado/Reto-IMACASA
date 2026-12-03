@@ -1,0 +1,8 @@
+{
+  "threshold": 0.2,
+  "counts": {
+    "prepared_pixels_equal": 49,
+    "onnx_prepared": 49,
+    "onnx_original": 49
+  }
+}

@@ -14,3 +14,9 @@ models
 checkpoints
 outputs
 **/__pycache__
+runs
+mlruns
+*.pt
+**/*.pt
+tools/revision_pc12
+.env.*
