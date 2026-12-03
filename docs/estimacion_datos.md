@@ -12,20 +12,17 @@
 | Dimensiones fuera de especificación | Metrología | Cámara calibrada y patrón de escala para dimensiones visibles, o calibre/galga para otras medidas; usar tolerancias oficiales. No se resuelve con YOLO por sí solo. |
 | Abolladura (categoría observada) | Por confirmar | Verificar si pertenece a PC12 y si la iluminación permite distinguirla. No se incluye en la cuota base. |
 
-La clase del detector B es `defecto`; los subtipos se conservan como metadatos para muestreo y evaluación, aunque no sean etiquetas de salida. Piezas OK se comparten entre los subtipos dentro de cada conjunto.
+La clase del detector B es `defecto`; los subtipos deben conservarse como metadatos verificados por QA en la campaña futura; human-v1 no dispone de un recuento final fiable por subtipo. Piezas OK se comparten entre los subtipos dentro de cada conjunto.
 
-## 2. Situación actual
+## 2. Situación actual (human-v1)
 
-| Condición | Fotografías seleccionadas (280) |
-|---|---:|
-| OK | 218 |
-| Desfase | 0 |
-| Mal inyectado | 11 |
-| Mal desbarbado | 50 |
-| Abolladura | 1 |
-| Dimensiones | 0 etiquetadas para metrología |
+| Split | OK | DEFECTO | Fotos | Grupos provisionales |
+|---|---:|---:|---:|---:|
+| Train | 102 | 350 | 452 | 49 |
+| Validación | 40 | 9 | 49 | 6 |
+| Test provisional | 37 | 5 | 42 | 5 |
 
-31 grupos provisionales en total, sin conteo físico certificado por subtipo. Solo 45 imágenes positivas de entrenamiento, 12 de validación y 5 de test. No se debe extrapolar capacidad de producción de estos datos ni asumir que los grupos equivalen a piezas verificadas.
+Se revisaron 506 fotos, se aceptaron 501 y se excluyeron cinco dudosas. El detector tiene una sola clase, sin conteo final fiable por subtipo: no se extrapolan los conteos iniciales a esta versión. Los nueve positivos de validación pertenecen a M040. Test: 19 falsas alarmas, 0 coincidencias de cajas respecto de etiquetas IA preliminares. Esto exige ampliar diversidad por pieza y validar las etiquetas con QA, no solo aumentar vistas repetidas. Las cuotas siguientes son propuestas de planificación y no un requisito contractual ni garantía estadística.
 
 ## 3. Fundamento de la estimación
 

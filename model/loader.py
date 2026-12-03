@@ -6,9 +6,9 @@ import pathlib
 def get_predictor():
     """PREDICTOR=dummy|real decide cuál se carga."""
     if os.getenv("PREDICTOR", "dummy") == "real":
-        from model.predictor import RealPredictor  # lo entrega Elena
+        from model.predictor_human import HumanPredictor  # lo entrega Elena
 
-        return RealPredictor(os.getenv("MODEL_PATH", "model/weights/model.onnx"))
+        return HumanPredictor(os.getenv("MODEL_PATH", "model/weights/model.onnx"))
     from model.dummy import DummyPredictor
 
     return DummyPredictor()

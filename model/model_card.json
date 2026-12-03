@@ -2,16 +2,69 @@
   "team": "PC12-Inyectado",
   "station": "PC12",
   "service_version": "1.0.0",
-  "mode": "a",
-  "model_name": "dummy-brillo",
-  "model_version": "v0",
-  "data_version": "sin-datos",
-  "classes": ["OK", "DEFECTO"],
-  "threshold": 0.5,
-  "review_band": [0.4, 0.6],
+  "mode": "b",
+  "model_name": "YOLO11n-PC12-human",
+  "model_version": "human-v1",
+  "data_version": "session-sha256:7cf2f18e32d9448051a18a3475c1c9c8ccdd21c429bfeb3a715a4aab8c74d4fb",
+  "classes": [
+    "OK",
+    "DEFECTO"
+  ],
+  "threshold": 0.2,
+  "review_band": [
+    0.2,
+    0.45
+  ],
   "metrics": {
-    "recall_defecto": 0.0,
-    "precision_defecto": 0.0,
-    "n_test_machetes": 0
-  }
+    "recall_defecto": 1.0,
+    "precision_defecto": 0.20833333333333334,
+    "n_test_machetes": 5,
+    "validation": {
+      "images": 49,
+      "positive_images": 9,
+      "boxes": 15,
+      "TP": 9,
+      "FP": 2,
+      "TN": 38,
+      "FN": 0,
+      "box_TP": 10,
+      "box_FP": 9,
+      "box_FN": 5,
+      "map50": 0.552,
+      "map50_95": 0.223,
+      "threshold": 0.2
+    },
+    "test": {
+      "model_sha256": "d50b9db3684144e2c14e3ed7b6ad7baaea5dac64054803e547d9d6c6273cf557",
+      "reference": "Etiquetas preliminares V1 asistidas por IA, no revisadas por humano ni certificadas QA. JPEG de imagen completa, no ROI. Grupos fisicos provisionales.",
+      "n_images": 42,
+      "n_groups": 5,
+      "median_api_inference_ms": 344.75,
+      "metrics": {
+        "threshold": 0.2,
+        "TP": 5,
+        "FP": 19,
+        "TN": 18,
+        "FN": 0,
+        "image_precision": 0.20833333333333334,
+        "image_recall": 1.0,
+        "image_F2": 0.5681818181818182,
+        "box_TP": 0,
+        "box_FP": 31,
+        "box_FN": 5,
+        "box_precision": 0.0,
+        "box_recall": 0.0,
+        "box_F1": 0.0,
+        "box_F2": 0.0,
+        "accuracy": 0.5476190476190477
+      }
+    }
+  },
+  "imgsz": 960,
+  "nms_iou": 0.45,
+  "limitations": [
+    "Prototipo academico, no apto para rechazo/aceptacion automatica de produccion.",
+    "Validacion: solo un grupo positivo M040. Test: etiquetas IA preliminares, cinco grupos provisionales, cero coincidencias IoU>=0.5.",
+    "Confianza no calibrada; toda decision requiere supervision humana."
+  ]
 }
