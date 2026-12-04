@@ -1,0 +1,15 @@
+{
+  "nota": "PROPUESTA del equipo MLOps. Estos limites NO estan aprobados: IMACASA QA debe aprobarlos (o cambiarlos) segun el costo de un escape y de una falsa alarma antes de usarlos para decidir una promocion real.",
+  "compuerta_absoluta": {
+    "recall_defecto": {"min": 0.95},
+    "fpr": {"max": 0.10},
+    "precision_defecto": {"min": 0.50},
+    "map50": {"min": 0.50},
+    "latencia_ms": {"max": 1000}
+  },
+  "no_regresion": {
+    "recall_defecto": {"delta_min": 0.0},
+    "fpr": {"delta_max": 0.02},
+    "map50": {"delta_min": -0.02}
+  }
+}

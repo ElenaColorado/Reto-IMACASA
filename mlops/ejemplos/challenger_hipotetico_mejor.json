@@ -1,0 +1,22 @@
+{
+  "hipotetico": true,
+  "nota": "Números inventados SOLO para demostrar el flujo; no es un modelo real. Caso: pasa la compuerta y no empeora al champion.",
+  "model_name": "YOLO11n-PC12-hipotetico",
+  "model_version": "hipotetico-mejor",
+  "mode": "b",
+  "threshold": 0.2,
+  "metrics": {
+    "test": {
+      "n_images": 71,
+      "median_api_inference_ms": 331.0,
+      "metrics": {
+        "threshold": 0.2,
+        "TP": 34,
+        "FP": 3,
+        "TN": 34,
+        "FN": 0,
+        "map50": 0.62
+      }
+    }
+  }
+}

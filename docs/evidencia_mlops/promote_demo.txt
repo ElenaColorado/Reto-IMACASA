@@ -1,0 +1,63 @@
+=== (a) human-v1 solo contra la compuerta absoluta ===
+$ python -m mlops.promote --challenger model/model_card.json --solo-compuerta
+Challenger: model/model_card.json
+Champion:   (solo compuerta absoluta)
+Criterios:  mlops/criterios_promocion.json  (PROPUESTA, pendiente de aprobación de QA)
+
+criterio                       valor     límite   resultado
+-----------------------------  --------  -------  ---------
+[compuerta] recall_defecto     1.0000    >= 0.95  OK
+[compuerta] fpr                0.5135    <= 0.1   FALLA
+[compuerta] precision_defecto  0.2083    >= 0.5   FALLA
+[compuerta] map50              N/D       >= 0.5   FALLA
+[compuerta] latencia_ms        344.7500  <= 1000  OK
+
+DECISION: RECHAZAR
+  - fpr=0.5135 no cumple <= 0.1.
+  - precision_defecto=0.2083 no cumple >= 0.5.
+  - Falta la métrica map50 en el challenger (se rechaza por prudencia).
+(codigo de salida: 1)
+
+=== (b) challenger hipotetico MEJOR vs human-v1 ===
+$ python -m mlops.promote --challenger mlops/ejemplos/challenger_hipotetico_mejor.json
+Challenger: mlops/ejemplos/challenger_hipotetico_mejor.json
+Champion:   model/model_card.json
+Criterios:  mlops/criterios_promocion.json  (PROPUESTA, pendiente de aprobación de QA)
+
+criterio                       valor     límite                       resultado
+-----------------------------  --------  ---------------------------  ---------
+[compuerta] recall_defecto     1.0000    >= 0.95                      OK
+[compuerta] fpr                0.0811    <= 0.1                       OK
+[compuerta] precision_defecto  0.9189    >= 0.5                       OK
+[compuerta] map50              0.6200    >= 0.5                       OK
+[compuerta] latencia_ms        331.0000  <= 1000                      OK
+[vs champion] recall_defecto   1.0000    >= 1.0000 (champion 1.0000)  OK
+[vs champion] fpr              0.0811    <= 0.5335 (champion 0.5135)  OK
+[vs champion] map50            0.6200    champion sin dato            N/A
+
+DECISION: PROMOVER
+(codigo de salida: 0)
+
+=== (c) challenger hipotetico PEOR vs human-v1 ===
+$ python -m mlops.promote --challenger mlops/ejemplos/challenger_hipotetico_peor.json
+Challenger: mlops/ejemplos/challenger_hipotetico_peor.json
+Champion:   model/model_card.json
+Criterios:  mlops/criterios_promocion.json  (PROPUESTA, pendiente de aprobación de QA)
+
+criterio                       valor     límite                       resultado
+-----------------------------  --------  ---------------------------  ---------
+[compuerta] recall_defecto     0.8235    >= 0.95                      FALLA
+[compuerta] fpr                0.0541    <= 0.1                       OK
+[compuerta] precision_defecto  0.9333    >= 0.5                       OK
+[compuerta] map50              0.6000    >= 0.5                       OK
+[compuerta] latencia_ms        329.0000  <= 1000                      OK
+[vs champion] recall_defecto   0.8235    >= 1.0000 (champion 1.0000)  FALLA
+[vs champion] fpr              0.0541    <= 0.5335 (champion 0.5135)  OK
+[vs champion] map50            0.6000    champion sin dato            N/A
+
+DECISION: RECHAZAR
+  - recall_defecto=0.8235 no cumple >= 0.95.
+  - recall_defecto=0.8235 empeora al champion (1.0000); límite >= 1.0000.
+(codigo de salida: 1)
+
+Nota: los challengers (b) y (c) son HIPOTETICOS, con numeros inventados; no son modelos reales.
