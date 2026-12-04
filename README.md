@@ -1,5 +1,7 @@
 ## Servicio de inferencia PC12 (Entrega 2)
 
+[![CI](https://github.com/ElenaColorado/Reto-IMACASA/actions/workflows/ci.yml/badge.svg)](https://github.com/ElenaColorado/Reto-IMACASA/actions/workflows/ci.yml)
+
 API de inspección de machetes (estación PC12 Inyectado). Contratos en `docs/contratos.md`.
 
 | Endpoint | Auth | Entrada | Salida |
@@ -27,3 +29,13 @@ Para desarrollo sin Docker: `uvicorn service.app:app --env-file .env --port 8001
 - YOLO11n ONNX, 960 px, umbral 0.20. Demo local verificada, **no apto para producción**: test provisional 54.76% accuracy, 20.83% precisión de imagen y 0% recall de cajas.
 - Requiere `model/weights/model.onnx` por DVC o transferencia autorizada y `PREDICTOR=real`. No incluir secretos en Git. Estado del túnel, DVC y CI/CD: verificar con responsables del equipo.
 <!-- PC12-MODEL-END -->
+
+### Pruebas y CI
+
+Cada `push` a `main` y cada Pull Request corre el CI de GitHub Actions: lint con `ruff`, pruebas con `pytest` (predictor dummy) y build de Docker con smoke test. Detalles en [docs/ci.md](docs/ci.md).
+
+```powershell
+pip install -r requirements.txt -r requirements-dev.txt
+ruff check .
+pytest -q
+```

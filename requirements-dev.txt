@@ -1,0 +1,4 @@
+# Herramientas de desarrollo y CI (el servicio en sí usa requirements.txt)
+ruff==0.17.6
+pytest==9.2.0
+httpx==0.29.0  # lo necesita el TestClient de FastAPI

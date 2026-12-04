@@ -1,0 +1,32 @@
+# Configuración de herramientas (ruff y pytest). No es un paquete instalable.
+
+[tool.ruff]
+target-version = "py312"  # misma versión que el Dockerfile (python:3.12-slim)
+
+[tool.ruff.lint]
+# Reglas escritas explícitamente para que una actualización de ruff no cambie el criterio.
+# E4/E7/E9 = errores de sintaxis e imports mal puestos; F = bugs típicos (variables o imports sin usar, nombres sin definir).
+select = ["E4", "E7", "E9", "F"]
+
+# Ignoramos SOLO reglas de estilo, y SOLO en los scripts de investigación/entrenamiento de Elena.
+# Son estilo compacto (varias sentencias por línea); no afecta la ejecución.
+# service/, tests/, mlops/, model/loader.py y model/dummy.py NO tienen ningún ignore.
+# Si Elena agrega un script nuevo con ese estilo, hay que añadirlo aquí (o formatearlo).
+[tool.ruff.lint.per-file-ignores]
+# E701 = varias sentencias tras ":" ; E702 = varias sentencias separadas por ";"
+"model/close_pc12.py" = ["E701", "E702"]  # estilo compacto de scripts de investigación; no afecta la ejecución
+"model/evaluate_localization.py" = ["E701", "E702"]  # idem
+"model/evaluate_reviewed.py" = ["E701", "E702"]  # idem
+"model/prepare_dataset.py" = ["E701", "E702"]  # idem
+"model/train_reviewed.py" = ["E701", "E702", "F401"]  # idem; `shutil` importado sin usar (investigación)
+"model/finalize_human.py" = ["E701", "E702", "E741"]  # idem; variable llamada `l`
+"model/verify_human_api.py" = ["E701", "E702", "E731", "F401"]  # idem; lambda asignada e imports sin usar
+"model/prep_roi.py" = ["F401"]  # `math` importado sin usar (investigación)
+# Servicio real: el estilo compacto del predictor de Elena (revisado, funciona; solo estilo).
+"model/predictor_human.py" = ["E701", "E702"]
+# Herramienta de revisión de etiquetas, fuera del servicio.
+"tools/**" = ["E701", "E702"]  # estilo compacto de scripts de investigación; no afecta la ejecución
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
