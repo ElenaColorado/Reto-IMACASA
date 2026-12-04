@@ -33,7 +33,7 @@ const pct = (n: number) => `${n.toFixed(1)}%`;
 
 function Mark({ light = false }: { light?: boolean }) {
   return (
-    <div className="brand-mark" aria-label="IMACASA Vision">
+    <div className="brand-mark" aria-label="IMAVISION">
       <span className={light ? "text-white" : "text-slate-950"}>IMA</span>
       <span className="text-blue-600">VISION</span>
     </div>
