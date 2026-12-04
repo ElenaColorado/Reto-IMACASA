@@ -14,6 +14,10 @@ La línea `docs/evidencia_mlops/linea_log_ejemplo.jsonl` se generó con el **có
 
 La herramienta `python -m mlops.trazar --log <log.jsonl> [--request-id ID | --ultima]` recorre la cadena y su salida para este ejemplo está en `docs/evidencia_mlops/trazabilidad_ejemplo.txt`.
 
+### Ejemplo con el log del servidor de producción
+
+El servidor de Juan Pablo registró en su `logs/predictions.jsonl` las tres peticiones de la prueba por el túnel ([evidencia_mlops/logs_produccion_jp.jsonl](evidencia_mlops/logs_produccion_jp.jsonl)). La línea `request_id` 92bb3645-7d95-4cc3-8f01-784544701d95 es la **falsa alarma**: DEFECTO con confianza 0.3606 y `needs_review: true`. `mlops.trazar` la lleva hasta el mismo modelo (`human-v1`, MLflow `pc12-detector` v1 `champion`, puntero DVC `9d31a3c3...`) y encuentra que su `image_sha256` es el de `samples/falla_01.jpg` ([evidencia_mlops/trazabilidad_produccion.txt](evidencia_mlops/trazabilidad_produccion.txt)). Es decir: un veredicto real de producción, en otra máquina, se rastrea hasta el archivo exacto de pesos y la foto que lo produjo.
+
 ## La cadena, eslabón por eslabón
 
 | # | Eslabón | Qué dice en el ejemplo | De dónde sale |

@@ -45,6 +45,8 @@ Dado un veredicto se puede recorrer la cadena: línea del log, `model_version` y
 
 Ejemplo real (`docs/evidencia_mlops/linea_log_ejemplo.jsonl`), generado con el código de producción y el modelo real en la máquina del autor, enviando `samples/defecto_01.jpg`: `request_id` 409dbed3-09ee-468f-8d1b-e9cdd0c99a7c, `model_version` `human-v1`, veredicto DEFECTO con confianza 0.7101 y 2 detecciones. La herramienta confirma que el SHA256 de los pesos locales coincide con la model card, que el MD5 del puntero DVC es `9d31a3c3...`, que la corrida de MLflow es `human-v1` (`4e3dc36c...`) con registro `pc12-detector` v1 y alias `champion`, y que `image_sha256` corresponde a `samples/defecto_01.jpg`. Reproducir el veredicto exige `git checkout model-human-v1`, `dvc pull`, levantar la API con `PREDICTOR=real` y enviar la misma imagen. Detalle en `docs/trazabilidad.md`.
 
+La cadena también se recorrió con un registro **del servidor de producción** de Juan Pablo: la línea `92bb3645-...` de su `logs/predictions.jsonl`, escrita durante la prueba por el túnel (5.6), es la falsa alarma de `falla_01.jpg` (DEFECTO 0.3606, `needs_review: true`) y `mlops.trazar` la lleva al mismo modelo, puntero DVC y foto (`docs/evidencia_mlops/trazabilidad_produccion.txt`).
+
 **Lo que aún no es trazable:** las fotos originales están en la máquina de Elena y no están en DVC; `data_version` es un hash de sesión de la herramienta de revisión, no una versión de datos en DVC; MLflow es local; y el log guarda el hash de la imagen, no la imagen.
 
 ## 5.4 Política de reentrenamiento
@@ -96,7 +98,7 @@ El 2026-12-03 (~22:47) se probó el servicio desplegado por Juan Pablo (Docker y
 | `POST /predict` `defecto_01.jpg` | DEFECTO, 0.7101, 2 cajas; 421 ms |
 | `POST /predict` `falla_01.jpg` | DEFECTO, 0.3606, 1 caja; 448 ms (falsa alarma conocida, cae en banda de revisión) |
 
-Los veredictos y confianzas son idénticos a los de una ejecución local en otra máquina, lo que respalda la reproducibilidad. Recomendación operativa: enviar una petición de calentamiento antes de cualquier evaluación, por el arranque en frío de casi 10 s.
+Los veredictos y confianzas son idénticos a los de una ejecución local en otra máquina, lo que respalda la reproducibilidad, y el servidor registró las tres predicciones en su log con el formato C5 (`docs/evidencia_mlops/logs_produccion_jp.jsonl`). Recomendación operativa: enviar una petición de calentamiento antes de cualquier evaluación, por el arranque en frío de casi 10 s.
 
 ## 5.7 Limitaciones
 

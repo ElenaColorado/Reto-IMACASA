@@ -16,6 +16,10 @@ Verificación de que el servicio desplegado por Juan Pablo (Docker + ngrok con d
 | `POST /predict` con `samples/defecto_01.jpg` | DEFECTO, confianza **0.7101**, 2 cajas | 421 ms |
 | `POST /predict` con `samples/falla_01.jpg` | DEFECTO, confianza **0.3606**, 1 caja | 448 ms; falsa alarma conocida de un machete bueno; cae en la banda de revisión, así que `needs_review` es verdadero |
 
+## Registro en el servidor
+
+El servidor de Juan Pablo escribió una línea C5 por cada predicción ([logs_produccion_jp.jsonl](logs_produccion_jp.jsonl)): mismos veredictos, confianzas y tiempos, y `image_sha256` idénticos a los de `samples/ok_01.jpg`, `defecto_01.jpg` y `falla_01.jpg`. Solo la falsa alarma (0.3606) quedó con `needs_review: true`.
+
 ## Qué demuestra
 
 - El servicio es accesible desde otra red con autenticación (401 sin credenciales, 200 con ellas).
