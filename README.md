@@ -32,7 +32,7 @@ Para desarrollo sin Docker: `uvicorn service.app:app --env-file .env --port 8001
 
 ### Pruebas y CI
 
-Cada `push` a `main` y cada Pull Request corre el CI de GitHub Actions: lint con `ruff`, pruebas con `pytest` (predictor dummy) y build de Docker con smoke test. Detalles en [docs/ci.md](docs/ci.md).
+Cada `push` a `main` y cada Pull Request corre el CI de GitHub Actions: lint con `ruff`, pruebas con `pytest` (predictor dummy) y build de Docker con smoke test. El CI usa el predictor falso porque el modelo no está en GitHub y lo que se revisa es el contrato de la API; el servicio real usa `PREDICTOR=real` ([por qué](docs/ci.md)).
 
 ```powershell
 pip install -r requirements.txt -r requirements-dev.txt
@@ -47,7 +47,7 @@ pytest -q
 3. Obtener el modelo `model/weights/model.onnx` (no está en git):
    - **Con DVC:** `pip install -r mlops/requirements.txt`, configurar el remoto compartido en tu máquina como indica [docs/versionado.md](docs/versionado.md) (`dvc remote add --local -d pc12 "<ruta a PC12-DVC-remote>"`) y correr `dvc pull`.
    - **O** pedir el archivo al equipo por transferencia autorizada. En ambos casos su SHA256 debe coincidir con `model/model_card.json`.
-4. Levantar el servicio: `docker compose up --build -d`.
+4. Levantar el servicio: `docker compose up --build -d`. Para probar solo en tu compu usa `docker compose up --build -d api` (sin el túnel: la URL pública la atiende una sola compu a la vez).
 5. Probar: `.\scripts\smoke_test.ps1` (PowerShell) o `bash scripts/smoke_test.sh http://127.0.0.1:8000 usuario:clave`.
 
 La primera petición tarda unos 10 s (carga del modelo); las siguientes, cerca de 0,4 s. Conviene enviar una petición de calentamiento antes de una demostración.

@@ -14,6 +14,16 @@ CI es un robot de GitHub (GitHub Actions) que, cada vez que alguien hace `push` 
 
 La prueba `tests/test_predictor_real.py` usa el modelo real; como el `.onnx` no está en el repo, en CI se **omite** (aparece como `skipped`).
 
+### ¿Por qué el CI usa el predictor falso (`dummy`)?
+
+El predictor falso **solo se usa en el CI** (y para desarrollo sin modelo). El servicio real, el que atiende la URL pública, corre con `PREDICTOR=real` y el modelo de Elena. Razones:
+
+1. **El modelo no está en GitHub.** Se versiona con DVC en una carpeta compartida del equipo; las máquinas de GitHub no tienen acceso a ella, y dárselo exigiría guardar credenciales como secretos.
+2. **El CI revisa el contrato, no la calidad del modelo.** Autenticación, códigos 400/401/422, formato del JSON y línea del log son iguales con cualquier predictor, porque los define `service/app.py`.
+3. **Rápido y predecible:** sin cargar el modelo, el CI termina en menos de 2 minutos.
+
+El modelo real se verifica aparte: `tests/test_predictor_real.py` en local (OK, DEFECTO y la falsa alarma conocida) y la prueba por el túnel desde otra red (`docs/evidencia_mlops/prueba_extremo_a_extremo.md`).
+
 **Job `docker`** (solo corre si `lint-test` pasó): construye la imagen, levanta el contenedor con credenciales desechables (no son secretos), espera a `/health`, corre `scripts/smoke_test.sh`, comprueba que una clave mala da 401 y un archivo que no es imagen da 400, y verifica que el `HEALTHCHECK` de Docker llegue a `healthy`. Si falla, imprime `docker logs`; al final siempre borra el contenedor.
 
 ## Por qué ruff está relajado solo en scripts de investigación

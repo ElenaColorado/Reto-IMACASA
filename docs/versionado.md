@@ -23,14 +23,17 @@ Limitaciones honestas: el registro de MLflow vive solo en la PC de quien lo ejec
 
 ## 3. Cómo obtener el modelo (compañeros)
 
-1. Instalar DVC: `pip install -r mlops/requirements.txt` (mejor dentro de un entorno virtual).
-2. Pedir acceso a la carpeta `PC12-DVC-remote` de OneDrive (la comparte David). Al aceptarla, usar **"Agregar acceso directo a Mis archivos"** para que aparezca en tu OneDrive.
-3. Configurar el remoto **solo en tu máquina** (`--local` no se sube a git):
+1. Pedir acceso a la carpeta `PC12-DVC-remote` (la comparte David). En OneDrive web → **Compartido** → la carpeta → **"Agregar acceso directo a Mis archivos"**. Luego, en el Explorador, clic derecho sobre la carpeta → **"Mantener siempre en este dispositivo"**.
+2. Copiar la ruta de esa carpeta: ábrela en el Explorador y copia la barra de direcciones (algo como `C:\Users\<tu usuario>\OneDrive - KEY INSTITUTE\PC12-DVC-remote`).
+3. Instalar solo DVC (no hace falta MLflow): `pip install dvc==3.67.1`.
+4. Desde la carpeta del repo, configurar el remoto **solo en tu máquina** (`--local` no se sube a git) y traer el modelo:
    ```
-   dvc remote add --local -d pc12 "<tu ruta a PC12-DVC-remote>"
+   python -m dvc remote add --local -d pc12 "<la ruta que copiaste>"
+   python -m dvc pull
    ```
-4. Traer el modelo: `dvc pull`. Queda en `model/weights/model.onnx`.
-5. Comprobar: `Get-FileHash model/weights/model.onnx` debe dar el SHA256 de `model/model_card.json`.
+   El modelo queda en `model/weights/model.onnx`.
+5. Comprobar: `Get-FileHash model/weights/model.onnx` debe dar el SHA256 de `model/model_card.json` (empieza con `D50B9DB3`).
+6. Correrlo: copiar `.env.example` a `.env` con `PREDICTOR=real`, luego `docker compose up --build -d api` (solo la API, sin túnel) y `.\scripts\smoke_test.ps1`.
 
 Recomendado: guardar la caché de DVC fuera de OneDrive con `dvc cache dir --local "<carpeta fuera de OneDrive>"`.
 
