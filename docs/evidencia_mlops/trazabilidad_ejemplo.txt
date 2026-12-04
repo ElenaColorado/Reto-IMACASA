@@ -1,0 +1,44 @@
+TRAZABILIDAD DE UN VEREDICTO
+============================
+
+1. Línea del log (C5)
+   timestamp: 2026-12-04T04:53:44.957490+00:00
+   request_id: 409dbed3-09ee-468f-8d1b-e9cdd0c99a7c
+   station: PC12
+   model_version: human-v1
+   data_version: session-sha256:7cf2f18e32d9448051a18a3475c1c9c8ccdd21c429bfeb3a715a4aab8c74d4fb
+   verdict: DEFECTO
+   confidence: 0.7101
+   n_detections: 2
+   inference_ms: 122.7
+   image_sha256: ef46c992d5ecff666355e7c77a76b7c69b9fb9747c6cd11664bf0f05f80412d3
+   needs_review: False
+
+2. Versiones
+   model_version: human-v1
+   data_version:  session-sha256:7cf2f18e32d9448051a18a3475c1c9c8ccdd21c429bfeb3a715a4aab8c74d4fb
+
+3. Model card (model/model_card.json)
+   model_name: YOLO11n-PC12-human
+   model_sha256: d50b9db3684144e2c14e3ed7b6ad7baaea5dac64054803e547d9d6c6273cf557
+   umbral: 0.2  banda de revisión: [0.2, 0.45]
+   data_version de la tarjeta coincide con el log
+
+4. Pesos (DVC)
+   puntero model/weights/model.onnx.dvc -> md5: 9d31a3c3d252180a85a0d4eb53b42ec3
+   model/weights/model.onnx local: SHA256 coincide con la tarjeta (d50b9db3684144e2c14e3ed7b6ad7baaea5dac64054803e547d9d6c6273cf557)
+
+5. MLflow
+   experimento: pc12-deteccion-defectos
+   corrida: human-v1 (4e3dc36ca5ff4bbf9214860475661565)
+   registro: pc12-detector v1, alias: champion
+
+6. Imagen
+   el image_sha256 coincide con samples/defecto_01.jpg
+
+7. Cómo reproducirlo
+   git checkout model-human-v1
+   dvc pull   # trae model/weights/model.onnx (ver docs/versionado.md)
+   PREDICTOR=real MODEL_PATH=model/weights/model.onnx API_USER=... API_PASS=... uvicorn service.app:app --port 8000
+   curl -u USUARIO:CLAVE -F "file=@samples/defecto_01.jpg" http://127.0.0.1:8000/predict
+   # Esperado: verdict=DEFECTO, confidence=0.7101

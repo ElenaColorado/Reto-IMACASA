@@ -1,0 +1,102 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Si llega un commit nuevo a la misma rama/PR, cancela la ejecución anterior.
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint-test:
+    name: Lint y pruebas
+    runs-on: ubuntu-latest
+    env:
+      PREDICTOR: dummy  # sin modelo real: el CI no tiene el .onnx
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"  # misma versión que el Dockerfile
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Lint (ruff)
+        run: ruff check .
+
+      - name: Pruebas (pytest)
+        run: pytest -q
+
+  docker:
+    name: Build Docker y smoke test
+    needs: lint-test
+    runs-on: ubuntu-latest
+    env:
+      # Credenciales desechables solo para el contenedor efímero del CI; no son secretos.
+      API_USER: ci_user
+      API_PASS: ci_pass_desechable
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Construir imagen
+        run: docker build -t pc12-api:ci .
+
+      - name: Levantar contenedor
+        run: |
+          docker run -d --name pc12-api -p 8000:8000 \
+            -e PREDICTOR=dummy -e API_USER -e API_PASS \
+            pc12-api:ci
+
+      - name: Esperar a /health (hasta 60 s)
+        run: |
+          for i in $(seq 1 30); do
+            code="$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8000/health || true)"
+            if [ "$code" = "200" ]; then echo "/health responde 200"; exit 0; fi
+            echo "esperando... ($i) código: $code"; sleep 2
+          done
+          echo "El servicio no respondió a tiempo"; exit 1
+
+      - name: Smoke test
+        run: bash scripts/smoke_test.sh http://127.0.0.1:8000 "$API_USER:$API_PASS"
+
+      - name: Pruebas extra con curl
+        run: |
+          code="$(curl -s -o /dev/null -w '%{http_code}' -u "$API_USER:clave_mala" http://127.0.0.1:8000/info)"
+          [ "$code" = "401" ] || { echo "clave incorrecta: se esperaba 401 y fue $code"; exit 1; }
+          echo "clave incorrecta -> 401 OK"
+          echo "esto no es una imagen" > no_imagen.txt
+          code="$(curl -s -o /dev/null -w '%{http_code}' -u "$API_USER:$API_PASS" -F "file=@no_imagen.txt" http://127.0.0.1:8000/predict)"
+          [ "$code" = "400" ] || { echo "no-imagen: se esperaba 400 y fue $code"; exit 1; }
+          echo "archivo no imagen -> 400 OK"
+
+      - name: Estado del HEALTHCHECK de Docker
+        run: |
+          for i in $(seq 1 12); do
+            estado="$(docker inspect --format '{{.State.Health.Status}}' pc12-api)"
+            echo "healthcheck: $estado"
+            [ "$estado" = "healthy" ] && exit 0
+            sleep 5
+          done
+          echo "El contenedor no quedó healthy"; exit 1
+
+      - name: Logs del contenedor (si algo falló)
+        if: failure()
+        run: docker logs pc12-api
+
+      - name: Borrar contenedor
+        if: always()
+        run: docker rm -f pc12-api
