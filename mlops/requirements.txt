@@ -1,0 +1,7 @@
+# Herramientas de MLOps para la maquina de desarrollo (versionado, registro, monitoreo).
+# NO se instalan en CI ni en la imagen Docker del servicio.
+# Instalar junto con los requisitos del proyecto:
+#   pip install -r requirements.txt -r requirements-dev.txt -r mlops/requirements.txt
+dvc==3.67.1
+mlflow==3.18.0
+matplotlib==3.11.2

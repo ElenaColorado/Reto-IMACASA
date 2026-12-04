@@ -1,0 +1,38 @@
+{
+  "nota": "Copia de evidencia: MLflow corre local, así que el repo guarda este resumen.",
+  "tracking_uri": "local (sqlite en ~/.mlflow-pc12)",
+  "experiment_name": "pc12-deteccion-defectos",
+  "experiment_id": "1",
+  "run_id_human_v1": "4e3dc36ca5ff4bbf9214860475661565",
+  "run_ids_exploratorios": {
+    "YOLOv8n inicial": "4ebefc58965f43d089f2e7e09e9f6459",
+    "YOLO11n inicial": "b0d676be261846a0b6057f11e706c697",
+    "YOLO11s inicial": "841804c1386b40e2a5829eddac9dad1f",
+    "YOLO11n ROI V2": "cb7b6447ce6b420a9fe8f7590b971067",
+    "YOLO11n ROI V3": "3e11e786398641e29a694013ccedb86d",
+    "YOLO11n ROI V4": "3b891d6da92d45649d411f63a43e04fa"
+  },
+  "registered_model": "pc12-detector",
+  "model_version": 1,
+  "alias": {
+    "champion": 1
+  },
+  "tags": {
+    "model_version": "human-v1",
+    "data_version": "session-sha256:7cf2f18e32d9448051a18a3475c1c9c8ccdd21c429bfeb3a715a4aab8c74d4fb",
+    "model_sha256": "d50b9db3684144e2c14e3ed7b6ad7baaea5dac64054803e547d9d6c6273cf557",
+    "dvc_md5": "9d31a3c3d252180a85a0d4eb53b42ec3",
+    "git_commit": "2b82e853396cdc11483a4ad2c9b320d64f49910d",
+    "git_branch": "feat/mlops",
+    "retroactivo": "true",
+    "estado": "prototipo – no apto para producción",
+    "nota": "Registro retroactivo: cada experimento usó fotos/etiquetas distintas, por eso no es una comparación limpia."
+  },
+  "metricas_clave": {
+    "val_map50": 0.552,
+    "val_map50_95": 0.223,
+    "test_image_recall": 1.0,
+    "test_image_precision": 0.20833333333333334,
+    "test_fpr": 0.5135135135135135
+  }
+}
