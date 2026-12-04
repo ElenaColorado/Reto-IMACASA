@@ -282,7 +282,6 @@ function PhotoView({ src, pred, loading }: { src: string | null; pred: Predictio
         </svg>
       ) : (
         <div style={{ position: "absolute", inset: 0, zIndex: 3, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 10, color: "#cbd5e1", textAlign: "center", padding: 20 }}>
-          <Upload size={34} />
           <strong>Sube o arrastra la foto del machete</strong>
           <span style={{ fontSize: 13, opacity: 0.8 }}>JPG o PNG. En el celular puedes usar la cámara.</span>
         </div>
