@@ -1,0 +1,574 @@
+﻿nombre_original,ruta_en_carpeta,categoria_sugerida,certeza,id_machete_provisional,clasificacion_previa,coincide_con_previa,uso_sugerido,split_sugerido,num_cajas,cajas_yolo,observaciones
+IMG_2160.HEIC,Buenos/Buenos/IMG_2160.HEIC,BUENO,alta,M001,Buenos,si,entrenar_negativo,val,0,,cacha texturizada sin defectos visibles
+IMG_2161.HEIC,IMG_2161.HEIC,BUENO,alta,M001,Buenos,si,entrenar_negativo,val,0,,sin defectos visibles; casi igual a 2160
+IMG_2162.HEIC,IMG_2162.HEIC,BUENO,alta,M001,Buenos,si,entrenar_negativo,val,0,,sin defectos visibles
+IMG_2163.HEIC,IMG_2163.HEIC,BUENO,alta,M001,Buenos,si,entrenar_negativo,val,0,,sin defectos visibles
+IMG_2164.HEIC,IMG_2164.HEIC,BUENO,alta,M001,Buenos,si,entrenar_negativo,val,0,,sin defectos visibles
+IMG_2165.HEIC,IMG_2165.HEIC,BUENO,media,M001,Buenos,si,entrenar_negativo,val,0,,"otra toma, posible mismo machete; sin defectos visibles"
+IMG_2166.HEIC,IMG_2166.HEIC,BUENO,alta,M001,Buenos,si,entrenar_negativo,val,0,,sin defectos visibles
+IMG_2167.HEIC,IMG_2167.HEIC,BUENO,media,M002,Buenos,si,entrenar_negativo,train,0,,marca blanquecina pequeña en el borde inferior izq (posible punto de inyeccion o rayon); no parece defecto
+IMG_2168.HEIC,IMG_2168.HEIC,BUENO,media,M002,Buenos,si,entrenar_negativo,train,0,,misma marca blanquecina en borde inferior izq
+IMG_2169.HEIC,IMG_2169.HEIC,BUENO,media,M002,Buenos,si,entrenar_negativo,train,0,,misma marca en borde inferior izq
+IMG_2170.HEIC,IMG_2170.HEIC,BUENO,media,M002,Buenos,si,entrenar_negativo,train,0,,misma marca en borde inferior izq
+IMG_2171.HEIC,IMG_2171.HEIC,BUENO,media,M002,Buenos,si,entrenar_negativo,train,0,,misma marca en borde inferior izq
+IMG_2172.HEIC,IMG_2172.HEIC,BUENO,media,M002,Buenos,si,entrenar_negativo,train,0,,misma marca en borde inferior izq
+IMG_2173.HEIC,IMG_2173.HEIC,BUENO,media,M002,Buenos,si,entrenar_negativo,train,0,,misma marca en borde inferior izq
+IMG_2174.HEIC,IMG_2174.HEIC,BUENO,alta,M003,Buenos,si,entrenar_negativo,train,0,,sin defectos visibles
+IMG_2175.HEIC,IMG_2175.HEIC,BUENO,alta,M003,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar previamente; misma pieza que 2174, sin defectos visibles"
+IMG_2176.HEIC,IMG_2176.HEIC,BUENO,alta,M004,Buenos,si,entrenar_negativo,train,0,,sin defectos visibles
+IMG_2177.HEIC,IMG_2177.HEIC,BUENO,alta,M004,Buenos,si,entrenar_negativo,train,0,,sin defectos visibles
+IMG_2178.HEIC,IMG_2178.HEIC,BUENO,alta,M004,Buenos,si,entrenar_negativo,train,0,,sin defectos visibles
+IMG_2179.HEIC,IMG_2179.HEIC,BUENO,alta,M004,Buenos,si,entrenar_negativo,train,0,,sin defectos visibles
+IMG_2180.HEIC,IMG_2180.HEIC,BUENO,alta,M004,Buenos,si,entrenar_negativo,train,0,,sin defectos visibles
+IMG_2181.HEIC,IMG_2181.HEIC,BUENO,alta,M005,Buenos,si,entrenar_negativo,train,0,,cara opuesta; sin defectos visibles
+IMG_2182.HEIC,IMG_2182.HEIC,BUENO,alta,M005,Buenos,si,entrenar_negativo,train,0,,sin defectos visibles
+IMG_2183.HEIC,IMG_2183.HEIC,BUENO,alta,M005,Buenos,si,entrenar_negativo,train,0,,foto invertida; sin defectos visibles
+IMG_2184.HEIC,IMG_2184.HEIC,BUENO,alta,M005,Buenos,si,entrenar_negativo,train,0,,sin defectos visibles
+IMG_2185.HEIC,IMG_2185.HEIC,BUENO,alta,M005,Buenos,si,entrenar_negativo,train,0,,sin defectos visibles
+IMG_2186.HEIC,IMG_2186.HEIC,BUENO,alta,M005,Buenos,si,entrenar_negativo,train,0,,sin defectos visibles
+IMG_2187.HEIC,IMG_2187.HEIC,BUENO,media,M005,Buenos,si,entrenar_negativo,train,0,,"borde inferior derecho ligeramente irregular, no concluyente"
+IMG_2188.HEIC,IMG_2188.HEIC,BUENO,alta,M006,Buenos,si,entrenar_negativo,val,0,,foto invertida; sin defectos visibles
+IMG_2189.HEIC,IMG_2189.HEIC,BUENO,alta,M006,Buenos,si,entrenar_negativo,val,0,,sin defectos visibles
+IMG_2190.HEIC,IMG_2190.HEIC,BUENO,alta,M006,Buenos,si,entrenar_negativo,val,0,,sin defectos visibles; muy similar a 2189
+IMG_2191.HEIC,IMG_2191.HEIC,BUENO,alta,M007,Buenos,si,entrenar_negativo,train,0,,sin defectos visibles
+IMG_2191(1).HEIC,IMG_2191(1).HEIC,DUPLICADO,alta,M007,Buenos,no,excluir,,0,,copia exacta de IMG_2191 (mismo tamaño y contenido); excluir del entrenamiento
+IMG_2192.HEIC,IMG_2192.HEIC,BUENO,alta,M007,Buenos,si,entrenar_negativo,train,0,,sin defectos visibles
+IMG_2197.HEIC,IMG_2197.HEIC,OTRO_DEFECTO,media,M008,Buenos,no,entrenar_positivo,train,1,0 0.4626 0.5250 0.1195 0.0661,modelo con remaches: remache central descentrado con crater/hundimiento alrededor; no parece normal (comparar con 2201-2204)
+IMG_2198.HEIC,IMG_2198.HEIC,OTRO_DEFECTO,media,M008,Buenos,no,entrenar_positivo,train,1,0 0.5551 0.4650 0.1472 0.1044,remache central descentrado con crater/hundimiento alrededor
+IMG_2199.HEIC,IMG_2199.HEIC,OTRO_DEFECTO,media,M008,Buenos,no,entrenar_positivo,train,1,0 0.4796 0.4880 0.0957 0.0865,remache central descentrado con crater/hundimiento alrededor
+IMG_2200.HEIC,IMG_2200.HEIC,OTRO_DEFECTO,media,M008,Buenos,no,entrenar_positivo,train,1,0 0.5249 0.5110 0.1139 0.0679,remache central descentrado con crater/hundimiento alrededor
+IMG_2201.HEIC,IMG_2201.HEIC,BUENO,alta,M009,Buenos,si,entrenar_negativo,val,0,,"modelo con remaches; remaches centrados, sin defectos visibles"
+IMG_2202.HEIC,IMG_2202.HEIC,BUENO,alta,M009,Buenos,si,entrenar_negativo,val,0,,sin defectos visibles
+IMG_2203.HEIC,IMG_2203.HEIC,BUENO,alta,M009,Buenos,si,entrenar_negativo,val,0,,sin defectos visibles
+IMG_2204.HEIC,IMG_2204.HEIC,BUENO,alta,M009,Buenos,si,entrenar_negativo,val,0,,sin defectos visibles
+IMG_2205.HEIC,IMG_2205.HEIC,BUENO,alta,M009,Buenos,si,entrenar_negativo,val,0,,sin defectos visibles
+IMG_2206.HEIC,IMG_2206.HEIC,BUENO,alta,M009,Buenos,si,entrenar_negativo,val,0,,sin defectos visibles
+IMG_2207.HEIC,IMG_2207.HEIC,ABOLLADURA,media,M010,Buenos,no,entrenar_positivo,train,1,0 0.5547 0.3813 0.3111 0.2496,"modelo liso; misma pieza que 2208-2213 (mismos rayones). Estaba en Buenos: superficie ondulada con hundimientos entre remache superior y agujero, rayones diagonales"
+IMG_2208.HEIC,IMG_2208.HEIC,ABOLLADURA,media,M010,Abolladura,si,entrenar_positivo,train,1,0 0.5839 0.3579 0.3780 0.2876,superficie ondulada/hundida en zona central superior; rayones
+IMG_2209.HEIC,IMG_2209.HEIC,ABOLLADURA,media,M010,Abolladura,si,entrenar_positivo,train,1,0 0.5450 0.4199 0.3708 0.2809,misma pieza; ondulaciones zona central
+IMG_2210.HEIC,IMG_2210.HEIC,ABOLLADURA,media,M010,Abolladura,si,entrenar_positivo,train,1,0 0.4802 0.3883 0.2060 0.3090,misma pieza; ondulaciones zona central
+IMG_2211.HEIC,IMG_2211.HEIC,ABOLLADURA,media,M010,Abolladura,si,entrenar_positivo,train,1,0 0.4920 0.4001 0.2181 0.3013,misma pieza; ondulaciones zona central
+IMG_2212.HEIC,IMG_2212.HEIC,ABOLLADURA,media,M010,Abolladura,si,entrenar_positivo,train,1,0 0.5542 0.3756 0.2550 0.3426,misma pieza; ondulaciones zona central
+IMG_2213.HEIC,IMG_2213.HEIC,ABOLLADURA,media,M010,Abolladura,si,entrenar_positivo,train,1,0 0.5412 0.4584 0.2410 0.1880,misma pieza; ondulaciones zona central
+IMG_2214.HEIC,IMG_2214.HEIC,ABOLLADURA,media,M011,Abolladura,si,entrenar_positivo,val,1,0 0.4098 0.2481 0.1827 0.0840,modelo liso; muesca/desprendimiento junto al remache del pomo y superficie irregular; marcas junto al remache inferior
+IMG_2215.HEIC,IMG_2215.HEIC,ABOLLADURA,media,M011,Abolladura,si,entrenar_positivo,val,1,0 0.3496 0.2118 0.1433 0.0852,muesca junto al remache del pomo; superficie irregular
+IMG_2216.HEIC,IMG_2216.HEIC,ABOLLADURA,media,M011,Abolladura,si,entrenar_positivo,val,1,0 0.3086 0.2630 0.1520 0.1020,muesca junto al remache del pomo; superficie irregular
+IMG_2217.HEIC,IMG_2217.HEIC,ABOLLADURA,media,M011,Abolladura,si,entrenar_positivo,val,1,0 0.6849 0.2940 0.1077 0.1470,muesca junto al remache del pomo
+IMG_2218.HEIC,IMG_2218.HEIC,ABOLLADURA,media,M011,Abolladura,si,entrenar_positivo,val,1,0 0.5151 0.1940 0.1040 0.1221,muesca junto al remache del pomo
+IMG_2219.HEIC,IMG_2219.HEIC,ABOLLADURA,media,M011,Sin clasificar,,entrenar_positivo,val,1,0 0.5396 0.1698 0.1095 0.1310,sin clasificar previamente; misma pieza que 2214-2218; muesca junto al remache del pomo
+IMG_2220.HEIC,IMG_2220.HEIC,ABOLLADURA,media,M011,Abolladura,si,entrenar_positivo,val,1,0 0.4381 0.1732 0.0870 0.1020,misma pieza que 2214-2218; muesca junto al remache del pomo; foto algo desenfocada
+IMG_2221.HEIC,IMG_2221.HEIC,ABOLLADURA,media,M011,Abolladura,si,entrenar_positivo,val,1,0 0.2705 0.2252 0.1174 0.1497,misma pieza que 2214-2218; muesca junto al remache del pomo
+IMG_2222.HEIC,IMG_2222.HEIC,ABOLLADURA,media,M011,Abolladura,si,entrenar_positivo,val,1,0 0.6658 0.1767 0.1701 0.1213,misma pieza que 2214-2218; muesca junto al remache del pomo
+IMG_2223.HEIC,IMG_2223.HEIC,ABOLLADURA,media,M011,Abolladura,si,entrenar_positivo,val,1,0 0.5838 0.1815 0.1461 0.0959,misma pieza que 2214-2218; muesca junto al remache del pomo
+IMG_2224.HEIC,IMG_2224.HEIC,ABOLLADURA,media,M011,Abolladura,si,entrenar_positivo,val,1,0 0.4881 0.1799 0.1202 0.0790,misma pieza que 2214-2218; muesca junto al remache del pomo
+IMG_2225.HEIC,IMG_2225.HEIC,DUDOSO,baja,M012,Abolladura,no,revisar,,0,,modelo texturizado con remaches; estaba en Abolladura pero no veo hundimientos claros (textura puede ocultarlos); posible bulto en el borde del pomo
+IMG_2226.HEIC,IMG_2226.HEIC,DUDOSO,baja,M012,Abolladura,no,revisar,,0,,modelo texturizado con remaches; estaba en Abolladura pero no veo hundimientos claros (textura puede ocultarlos); posible bulto en el borde del pomo
+IMG_2227.HEIC,IMG_2227.HEIC,DUDOSO,baja,M012,Abolladura,no,revisar,,0,,modelo texturizado con remaches; estaba en Abolladura pero no veo hundimientos claros (textura puede ocultarlos); posible bulto en el borde del pomo
+IMG_2228.HEIC,IMG_2228.HEIC,DUDOSO,baja,M012,Abolladura,no,revisar,,0,,modelo texturizado con remaches; estaba en Abolladura pero no veo hundimientos claros (textura puede ocultarlos); posible bulto en el borde del pomo
+IMG_2229.HEIC,IMG_2229.HEIC,DUDOSO,baja,M012,Abolladura,no,revisar,,0,,modelo texturizado con remaches; estaba en Abolladura pero no veo hundimientos claros (textura puede ocultarlos); posible bulto en el borde del pomo
+IMG_2230.HEIC,IMG_2230.HEIC,DUDOSO,baja,M012,Abolladura,no,revisar,,0,,modelo texturizado con remaches; estaba en Abolladura pero no veo hundimientos claros (textura puede ocultarlos); posible bulto en el borde del pomo
+IMG_2231.HEIC,IMG_2231.HEIC,DUDOSO,baja,M012,Abolladura,no,revisar,,0,,modelo texturizado con remaches; estaba en Abolladura pero no veo hundimientos claros (textura puede ocultarlos); posible bulto en el borde del pomo
+IMG_2232.HEIC,IMG_2232.HEIC,DUDOSO,baja,M012,Abolladura,no,revisar,,0,,modelo texturizado con remaches; estaba en Abolladura pero no veo hundimientos claros (textura puede ocultarlos); posible bulto en el borde del pomo
+IMG_2233.HEIC,IMG_2233.HEIC,DUDOSO,baja,M013,Abolladura,no,revisar,,0,,modelo texturizado con remaches; estaba en Abolladura pero no veo hundimientos claros a esta resolucion
+IMG_2234.HEIC,IMG_2234.HEIC,DUDOSO,baja,M013,Abolladura,no,revisar,,0,,modelo texturizado con remaches; estaba en Abolladura pero no veo hundimientos claros a esta resolucion
+IMG_2235.HEIC,IMG_2235.HEIC,DUDOSO,baja,M013,Abolladura,no,revisar,,0,,modelo texturizado con remaches; estaba en Abolladura pero no veo hundimientos claros a esta resolucion
+IMG_2236.HEIC,IMG_2236.HEIC,DUDOSO,baja,M013,Abolladura,no,revisar,,0,,modelo texturizado con remaches; estaba en Abolladura pero no veo hundimientos claros a esta resolucion
+IMG_2237.HEIC,Abolladura/Abolladura/IMG_2237.HEIC,DUDOSO,baja,M013,Abolladura,no,revisar,,0,,modelo texturizado con remaches; estaba en Abolladura pero no veo hundimientos claros a esta resolucion
+IMG_2238.HEIC,IMG_2238.HEIC,DUDOSO,baja,M013,Abolladura,no,revisar,,0,,modelo texturizado con remaches; estaba en Abolladura pero no veo hundimientos claros a esta resolucion
+IMG_2239.HEIC,IMG_2239.HEIC,ABOLLADURA,media,M014,Sin clasificar,,entrenar_positivo,train,1,0 0.4750 0.5258 0.1625 0.1434,sin clasificar previamente; modelo liso con hundimientos/marcas oscuras en la parte inferior izquierda
+IMG_2240.HEIC,IMG_2240.HEIC,ABOLLADURA,media,M014,Abolladura,si,entrenar_positivo,train,1,0 0.4681 0.5238 0.2228 0.1731,hundimientos/ondulaciones en la parte inferior izquierda
+IMG_2241.HEIC,IMG_2241.HEIC,ABOLLADURA,media,M014,Abolladura,si,entrenar_positivo,train,1,0 0.5258 0.5836 0.1821 0.2903,hundimientos/ondulaciones en la parte inferior izquierda; franja negra superior en la foto
+IMG_2242.HEIC,IMG_2242.HEIC,ABOLLADURA,media,M014,Abolladura,si,entrenar_positivo,train,1,0 0.5164 0.5775 0.1845 0.2662,hundimientos en la parte inferior izquierda
+IMG_2243.HEIC,IMG_2243.HEIC,ABOLLADURA,baja,M014,Abolladura,si,revisar_caja_baja_certeza,,1,0 0.5988 0.4883 0.1358 0.1388,foto lejana; marcas en la zona central inferior
+IMG_2244.HEIC,IMG_2244.HEIC,DESFASE,baja,M015,Desfase,si,revisar_sin_caja,,0,,vista del lomo: se ve la espiga entre las dos cachas; la linea se curva cerca del extremo pero no puedo confirmar el desalineamiento
+IMG_2245.HEIC,IMG_2245.HEIC,DESFASE,baja,M015,Desfase,si,revisar_sin_caja,,0,,"vista del lomo, igual que 2244; desalineamiento no confirmado"
+IMG_2246.HEIC,IMG_2246.HEIC,DESFASE,baja,M015,Desfase,si,revisar_sin_caja,,0,,"vista frontal del extremo sostenido en la mano, fondo de planta con personas; posible desalineamiento de las cachas, no confirmado"
+IMG_2247.HEIC,IMG_2247.HEIC,DESFASE,baja,M015,Desfase,si,revisar_sin_caja,,0,,"casi igual a 2246 (casi duplicado), algo desenfocada"
+IMG_2248.HEIC,IMG_2248.HEIC,DESFASE,media,M016,Desfase,si,entrenar_positivo,train,1,0 0.4830 0.5124 0.5298 0.1255,"vista del lomo: las dos cachas no cierran al ras, junta irregular y escalon entre mitades"
+IMG_2249.HEIC,IMG_2249.HEIC,DESFASE,media,M016,Desfase,si,entrenar_positivo,train,1,0 0.4795 0.5364 0.5360 0.1772,"vista del lomo, igual que 2248 (casi duplicado)"
+IMG_2250.HEIC,IMG_2250.HEIC,DESFASE,media,M016,Desfase,si,entrenar_positivo,train,1,0 0.4828 0.4994 0.5304 0.1238,"vista del lomo, igual que 2248 (casi duplicado)"
+IMG_2251.HEIC,IMG_2251.HEIC,DESFASE,baja,M017,Desfase,si,revisar_sin_caja,,0,,"vista frontal del extremo sostenido en la mano; las mitades parecen de grosor distinto, desalineamiento no confirmado"
+IMG_2252.HEIC,IMG_2252.HEIC,DESFASE,baja,M017,Desfase,si,revisar_sin_caja,,0,,"vista frontal del extremo sostenido en la mano; las mitades parecen de grosor distinto, desalineamiento no confirmado"
+IMG_2253.HEIC,IMG_2253.HEIC,DESFASE,baja,M017,Desfase,si,revisar_sin_caja,,0,,"vista frontal del extremo sostenido en la mano; las mitades parecen de grosor distinto, desalineamiento no confirmado; foto desenfocada"
+IMG_2254.HEIC,IMG_2254.HEIC,DESFASE,baja,M017,Desfase,si,revisar_sin_caja,,0,,"vista frontal del extremo sostenido en la mano; las mitades parecen de grosor distinto, desalineamiento no confirmado; foto desenfocada"
+IMG_2255.HEIC,IMG_2255.HEIC,DESFASE,baja,M018,Desfase,si,revisar_sin_caja,,0,,vista del lomo; junta recta pero mitades aparentemente de ancho distinto
+IMG_2256.HEIC,IMG_2256.HEIC,DESFASE,baja,M018,Desfase,si,revisar_sin_caja,,0,,copia casi identica de 2255 (hash identico)
+IMG_2257.HEIC,IMG_2257.HEIC,ABOLLADURA,baja,M019,Abolladura,si,revisar_caja_baja_certeza,,1,0 0.4545 0.3947 0.2545 0.2306,"modelo liso, ondulaciones/estrias en la superficie central"
+IMG_2258.HEIC,IMG_2258.HEIC,DESFASE,media,M020,Desfase,si,entrenar_positivo,train,1,0 0.5352 0.5398 0.2163 0.5652,"vista del lomo: la junta entre cachas es curva, no recta"
+IMG_2259.HEIC,IMG_2259.HEIC,ABOLLADURA,baja,M019,Abolladura,si,revisar_caja_baja_certeza,,1,0 0.4813 0.4565 0.1797 0.1846,"modelo liso; superficie irregular cerca del logo, no concluyente"
+IMG_2260.HEIC,IMG_2260.HEIC,DUDOSO,baja,M021,Abolladura,no,revisar,,0,,"estaba en Abolladura; cacha de textura granulada (sin cuadricula), posible otro modelo; no veo hundimiento claro"
+IMG_2261.HEIC,IMG_2261.HEIC,ABOLLADURA,baja,M022,Abolladura,si,revisar_caja_baja_certeza,,1,0 0.3242 0.4044 0.0938 0.1134,"modelo granulado; ligera irregularidad en el borde izq inferior, no concluyente"
+IMG_2262.HEIC,IMG_2262.HEIC,DESFASE,baja,M023,Desfase,si,revisar_sin_caja,,0,,"vista frontal en la mano, pieza pequena en la foto; no se aprecia el desalineamiento; foto poco util"
+IMG_2263.HEIC,IMG_2263.HEIC,NO_UTILIZABLE,media,M023,Desfase,no,excluir,,0,,desenfocada y la pieza ocupa muy poco de la foto
+IMG_2264.HEIC,IMG_2264.HEIC,ABOLLADURA,baja,M022,Abolladura,si,revisar_sin_caja,,0,,"modelo granulado; irregularidad en borde cerca del pomo, no concluyente"
+IMG_2265.HEIC,IMG_2265.HEIC,ABOLLADURA,media,M022,Abolladura,si,entrenar_positivo,val,1,0 0.3800 0.3796 0.1108 0.1259,pequeno hundimiento/muesca en el borde izquierdo cerca de la hoja
+IMG_2266.HEIC,IMG_2266.HEIC,MAL_INYECTADO,alta,M024,Abolladura,no,entrenar_positivo,val,1,0 0.4908 0.4844 0.1203 0.1170,vista lateral: material arrancado/faltante en el extremo de la cacha junto a la hoja (estaba en Abolladura)
+IMG_2267.HEIC,IMG_2267.HEIC,MAL_INYECTADO,media,M024,Abolladura,no,entrenar_positivo,val,1,0 0.5073 0.5125 0.1367 0.1290,"misma pieza que 2266, faltante en el extremo junto a la hoja; franjas negras en la foto"
+IMG_2268.HEIC,IMG_2268.HEIC,BUENO,alta,M025,Buenos,si,entrenar_negativo,val,0,,modelo granulado sin defectos visibles
+IMG_2269.HEIC,IMG_2269.HEIC,BUENO,alta,M025,Buenos,si,entrenar_negativo,val,0,,modelo granulado sin defectos visibles
+IMG_2271.HEIC,IMG_2271.HEIC,BUENO,alta,M025,Buenos,si,entrenar_negativo,val,0,,modelo granulado sin defectos visibles
+IMG_2272.HEIC,IMG_2272.HEIC,BUENO,alta,M025,Buenos,si,entrenar_negativo,val,0,,modelo granulado sin defectos visibles
+IMG_2270.HEIC,IMG_2270.HEIC,BUENO,media,M025,Buenos,si,entrenar_negativo,val,0,,"pequenas marcas en el borde izq inferior, probablemente normales"
+IMG_2278.JPG,IMG_2278.JPG,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.4005 0.5767 0.0835 0.1441,sin clasificar previamente; remache central descentrado con crater (como 2197-2200)
+IMG_2281.HEIC,IMG_2281.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.4550 0.4839 0.1278 0.0732,sin clasificar previamente; remache central descentrado con crater
+IMG_2282.HEIC,IMG_2282.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.4857 0.4883 0.1380 0.0711,sin clasificar previamente; remache central descentrado con crater/hundimiento alrededor
+IMG_2283.HEIC,IMG_2283.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.4851 0.5104 0.1271 0.0674,sin clasificar previamente; remache central descentrado con crater/hundimiento alrededor
+IMG_2284.HEIC,IMG_2284.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.4937 0.4929 0.1229 0.0621,sin clasificar previamente; remache central descentrado con crater/hundimiento alrededor
+IMG_2285.HEIC,IMG_2285.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.5888 0.4503 0.1200 0.1941,sin clasificar previamente; remache central descentrado con crater/hundimiento alrededor
+IMG_2286.HEIC,IMG_2286.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.5476 0.5211 0.1253 0.1960,sin clasificar previamente; remache central descentrado con crater/hundimiento alrededor
+IMG_2287.HEIC,IMG_2287.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.5124 0.5555 0.1283 0.1955,sin clasificar previamente; remache central descentrado con crater/hundimiento alrededor
+IMG_2288.HEIC,IMG_2288.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.4487 0.5362 0.1362 0.2070,sin clasificar previamente; remache central descentrado con crater/hundimiento alrededor
+IMG_2289.HEIC,IMG_2289.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.4654 0.5216 0.1412 0.2002,sin clasificar previamente; remache central descentrado con crater/hundimiento alrededor
+IMG_2290.HEIC,IMG_2290.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.4629 0.4997 0.1584 0.1867,sin clasificar previamente; remache central descentrado con crater/hundimiento alrededor
+IMG_2291.HEIC,IMG_2291.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.4767 0.4954 0.1554 0.1560,sin clasificar previamente; remache central descentrado con crater/hundimiento alrededor
+IMG_2292.HEIC,IMG_2292.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.5204 0.5435 0.1355 0.1299,sin clasificar previamente; remache central descentrado con crater/hundimiento alrededor
+IMG_2293.HEIC,IMG_2293.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.4222 0.4828 0.1514 0.1354,sin clasificar previamente; remache central descentrado con crater/hundimiento alrededor
+IMG_2294.HEIC,IMG_2294.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.3957 0.4525 0.1556 0.1646,sin clasificar previamente; remache central descentrado con crater/hundimiento alrededor
+IMG_2295.HEIC,IMG_2295.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.3421 0.5785 0.1731 0.1399,sin clasificar previamente; remache central descentrado con crater/hundimiento alrededor
+IMG_2296.HEIC,IMG_2296.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.3775 0.5423 0.1921 0.1407,sin clasificar previamente; remache central descentrado con crater
+IMG_2297.HEIC,IMG_2297.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.4220 0.5108 0.2120 0.1402,sin clasificar previamente; remache central descentrado con crater
+IMG_2299.HEIC,IMG_2299.HEIC,OTRO_DEFECTO,media,M008,Sin clasificar,,entrenar_positivo,train,1,0 0.3795 0.4356 0.2198 0.1119,sin clasificar previamente; remache central descentrado con crater
+IMG_2300.HEIC,IMG_2300.HEIC,MAL_DESBARBADO,media,M026,Mal desbarbado,si,entrenar_positivo,train,1,0 0.5613 0.5134 0.0461 0.0864,vista de canto: rebaba/escama sobresaliendo del borde derecho (no confundir con las cabezas de remache)
+IMG_2301.HEIC,IMG_2301.HEIC,MAL_DESBARBADO,media,M026,Mal desbarbado,si,entrenar_positivo,train,1,0 0.5539 0.5126 0.0469 0.0865,vista de canto: rebaba/escama sobresaliendo del borde derecho (no confundir con las cabezas de remache)
+IMG_2302.HEIC,IMG_2302.HEIC,MAL_DESBARBADO,media,M026,Mal desbarbado,si,entrenar_positivo,train,1,0 0.5577 0.5146 0.0447 0.0865,vista de canto: rebaba/escama sobresaliendo del borde derecho (no confundir con las cabezas de remache)
+IMG_2303.HEIC,IMG_2303.HEIC,MAL_DESBARBADO,media,M026,Mal desbarbado,si,entrenar_positivo,train,1,0 0.6385 0.5142 0.0663 0.0869,vista de canto: rebaba/escama sobresaliendo del borde derecho (no confundir con las cabezas de remache)
+IMG_2304.HEIC,IMG_2304.HEIC,MAL_DESBARBADO,baja,M027,Mal desbarbado,si,revisar_caja_baja_certeza,,1,0 0.5923 0.5211 0.0831 0.0648,vista de canto: pequena rebaba en el borde superior derecho
+IMG_2305.HEIC,IMG_2305.HEIC,MAL_DESBARBADO,baja,M027,Mal desbarbado,si,revisar_caja_baja_certeza,,1,0 0.5796 0.5126 0.1049 0.1179,vista de canto: pequena rebaba en el borde derecho
+IMG_2306.HEIC,IMG_2306.HEIC,MAL_DESBARBADO,media,M027,Mal desbarbado,si,entrenar_positivo,train,1,0 0.5493 0.5333 0.0900 0.0712,vista de canto: rebaba sobresaliendo en el borde derecho
+IMG_2307.HEIC,IMG_2307.HEIC,MAL_DESBARBADO,media,M027,Mal desbarbado,si,entrenar_positivo,train,1,0 0.5449 0.5018 0.0903 0.0721,vista de canto: rebaba sobresaliendo en el borde derecho
+IMG_2667.jpeg,IMG_2667.jpeg,MAL_DESBARBADO,media,M028,Abolladura,no,entrenar_positivo,train,1,0 0.4854 0.7747 0.0675 0.0674,modelo granulado; estaba en Abolladura: pequena espiga de material (rebaba) en el borde inferior junto al pomo; no veo hundimiento
+IMG_2664.jpeg,IMG_2664.jpeg,DUDOSO,baja,M029,Sin clasificar,,revisar,,0,,"sin clasificar; foto en mano en planta (fondo con piernas de personas), pieza pequena; no se ve defecto a esta escala"
+IMG_2666.jpeg,IMG_2666.jpeg,DUDOSO,baja,M029,Sin clasificar,,revisar,,0,,"sin clasificar; foto en mano en planta, pieza pequena y algo desenfocada"
+IMG_2668.jpeg,IMG_2668.jpeg,MAL_DESBARBADO,media,M028,Abolladura,no,entrenar_positivo,train,1,0 0.4664 0.7485 0.0839 0.0611,misma pieza que 2667; estaba en Abolladura: espiga de rebaba en el borde inferior junto al pomo; tambien escalon/linea de textura hacia el 78% de la altura (probable linea de molde). No veo hundimientos
+IMG_2669.jpeg,IMG_2669.jpeg,MAL_DESBARBADO,baja,M028,Abolladura,no,revisar_sin_caja,,0,,misma pieza que 2667; la rebaba no se distingue bien en esta toma; estaba en Abolladura
+IMG_2670.jpeg,IMG_2670.jpeg,MAL_DESBARBADO,media,M028,Abolladura,no,entrenar_positivo,train,1,0 0.3660 0.7526 0.0993 0.0736,misma pieza que 2667; estaba en Abolladura: espiga de rebaba en el borde inferior junto al pomo; tambien escalon/linea de textura hacia el 78% de la altura (probable linea de molde). No veo hundimientos
+IMG_2671.jpeg,IMG_2671.jpeg,MAL_DESBARBADO,baja,M028,Abolladura,no,revisar_sin_caja,,0,,misma pieza que 2667; la rebaba no se distingue bien en esta toma; estaba en Abolladura
+IMG_2672.jpeg,IMG_2672.jpeg,MAL_DESBARBADO,media,M028,Abolladura,no,entrenar_positivo,train,1,0 0.2276 0.7320 0.1129 0.0843,misma pieza que 2667; estaba en Abolladura: espiga de rebaba en el borde inferior junto al pomo; tambien escalon/linea de textura hacia el 78% de la altura (probable linea de molde). No veo hundimientos
+IMG_2673.jpeg,IMG_2673.jpeg,MAL_DESBARBADO,media,M028,Abolladura,no,entrenar_positivo,train,1,0 0.2065 0.7204 0.1146 0.0859,misma pieza que 2667; estaba en Abolladura: espiga de rebaba en el borde inferior junto al pomo; tambien escalon/linea de textura hacia el 78% de la altura (probable linea de molde). No veo hundimientos
+IMG_2674.jpeg,IMG_2674.jpeg,MAL_DESBARBADO,baja,M028,Abolladura,no,revisar_sin_caja,,0,,misma pieza que 2667; la rebaba no se distingue bien en esta toma; estaba en Abolladura
+IMG_2675.jpeg,IMG_2675.jpeg,MAL_DESBARBADO,media,M028,Abolladura,no,entrenar_positivo,train,1,0 0.2168 0.6775 0.1101 0.0833,misma pieza que 2667; estaba en Abolladura: espiga de rebaba en el borde inferior junto al pomo; tambien escalon/linea de textura hacia el 78% de la altura (probable linea de molde). No veo hundimientos
+IMG_2676.jpeg,IMG_2676.jpeg,MAL_DESBARBADO,media,M028,Abolladura,no,entrenar_positivo,train,1,0 0.1881 0.6383 0.1032 0.0788,misma pieza que 2667; estaba en Abolladura: espiga de rebaba en el borde inferior junto al pomo; tambien escalon/linea de textura hacia el 78% de la altura (probable linea de molde). No veo hundimientos
+IMG_2677.jpeg,IMG_2677.jpeg,MAL_DESBARBADO,media,M028,Abolladura,no,entrenar_positivo,train,1,0 0.1820 0.6205 0.0964 0.0743,misma pieza que 2667; estaba en Abolladura: espiga de rebaba en el borde inferior junto al pomo; tambien escalon/linea de textura hacia el 78% de la altura (probable linea de molde). No veo hundimientos
+IMG_2678.jpeg,IMG_2678.jpeg,MAL_DESBARBADO,media,M028,Abolladura,no,entrenar_positivo,train,1,0 0.1635 0.5563 0.0916 0.0711,misma pieza que 2667; estaba en Abolladura: espiga de rebaba en el borde inferior junto al pomo; tambien escalon/linea de textura hacia el 78% de la altura (probable linea de molde). No veo hundimientos
+IMG_2679.jpeg,IMG_2679.jpeg,MAL_DESBARBADO,media,M028,Abolladura,no,entrenar_positivo,train,1,0 0.1274 0.5216 0.0904 0.0718,misma pieza que 2667; estaba en Abolladura: espiga de rebaba en el borde inferior junto al pomo; tambien escalon/linea de textura hacia el 78% de la altura (probable linea de molde). No veo hundimientos
+IMG_2680.jpeg,IMG_2680.jpeg,MAL_DESBARBADO,baja,M028,Abolladura,no,revisar_sin_caja,,0,,misma pieza que 2667; la rebaba no se distingue bien en esta toma; estaba en Abolladura
+IMG_2681.jpeg,IMG_2681.jpeg,MAL_DESBARBADO,baja,M028,Abolladura,no,revisar_sin_caja,,0,,misma pieza que 2667; la rebaba no se distingue bien en esta toma; estaba en Abolladura
+IMG_2682.jpeg,IMG_2682.jpeg,DUDOSO,baja,M030,Abolladura,no,revisar,,0,,modelo granulado; estaba en Abolladura pero no distingo hundimientos en la textura
+IMG_2683.jpeg,IMG_2683.jpeg,DUDOSO,baja,M030,Abolladura,no,revisar,,0,,modelo granulado; estaba en Abolladura pero no distingo hundimientos en la textura
+IMG_2684.jpeg,IMG_2684.jpeg,DUDOSO,baja,M030,Abolladura,no,revisar,,0,,modelo granulado; estaba en Abolladura pero no distingo hundimientos en la textura
+IMG_2685.jpeg,IMG_2685.jpeg,DUDOSO,baja,M030,Abolladura,no,revisar,,0,,modelo granulado; estaba en Abolladura pero no distingo hundimientos en la textura
+IMG_2686.jpeg,IMG_2686.jpeg,DUDOSO,baja,M030,Abolladura,no,revisar,,0,,modelo granulado; estaba en Abolladura pero no distingo hundimientos en la textura; foto lejana
+IMG_2687.jpeg,IMG_2687.jpeg,DUDOSO,baja,M030,Abolladura,no,revisar,,0,,modelo granulado; estaba en Abolladura pero no distingo hundimientos en la textura
+IMG_2688.jpeg,IMG_2688.jpeg,DUDOSO,baja,M030,Abolladura,no,revisar,,0,,modelo granulado; estaba en Abolladura pero no distingo hundimientos en la textura
+IMG_2689.jpeg,IMG_2689.jpeg,DUDOSO,baja,M030,Abolladura,no,revisar,,0,,modelo granulado; estaba en Abolladura pero no distingo hundimientos en la textura
+IMG_2690.jpeg,IMG_2690.jpeg,DUDOSO,baja,M030,Abolladura,no,revisar,,0,,modelo granulado; estaba en Abolladura pero no distingo hundimientos en la textura
+IMG_2691.jpeg,IMG_2691.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado con marcas/puntos blancos alineados en el centro-derecha (rayon o residuo); no se si es defecto
+IMG_2692.jpeg,IMG_2692.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado con marcas/puntos blancos alineados en el centro-derecha (rayon o residuo); no se si es defecto
+IMG_2693.jpeg,IMG_2693.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado con marcas/puntos blancos alineados en el centro-derecha (rayon o residuo); no se si es defecto
+IMG_2694.jpeg,IMG_2694.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado con marcas/puntos blancos alineados en el centro-derecha (rayon o residuo); no se si es defecto
+IMG_2695.jpeg,IMG_2695.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado con marcas/puntos blancos alineados en el centro-derecha (rayon o residuo); no se si es defecto
+IMG_2696.jpeg,IMG_2696.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza que 2691-2695: linea de puntos/raspaduras blanquecinas bajo el logo (posible linea de flujo de inyeccion o rayon) y pequena grieta junto al agujero; no confirmado como defecto
+IMG_2697.jpeg,IMG_2697.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza que 2691-2695: linea de puntos/raspaduras blanquecinas bajo el logo (posible linea de flujo de inyeccion o rayon) y pequena grieta junto al agujero; no confirmado como defecto
+IMG_2698.jpeg,IMG_2698.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza que 2691-2695: linea de puntos/raspaduras blanquecinas bajo el logo (posible linea de flujo de inyeccion o rayon) y pequena grieta junto al agujero; no confirmado como defecto
+IMG_2699.jpeg,IMG_2699.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza que 2691-2695: linea de puntos/raspaduras blanquecinas bajo el logo (posible linea de flujo de inyeccion o rayon) y pequena grieta junto al agujero; no confirmado como defecto
+IMG_2700.jpeg,IMG_2700.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza que 2691-2695: linea de puntos/raspaduras blanquecinas bajo el logo (posible linea de flujo de inyeccion o rayon) y pequena grieta junto al agujero; no confirmado como defecto
+IMG_2701.jpeg,IMG_2701.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza que 2691-2695: linea de puntos/raspaduras blanquecinas bajo el logo (posible linea de flujo de inyeccion o rayon) y pequena grieta junto al agujero; no confirmado como defecto
+IMG_2702.jpeg,IMG_2702.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza que 2691-2695: linea de puntos/raspaduras blanquecinas bajo el logo (posible linea de flujo de inyeccion o rayon) y pequena grieta junto al agujero; no confirmado como defecto
+IMG_2703.jpeg,IMG_2703.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza que 2691-2695: linea de puntos/raspaduras blanquecinas bajo el logo (posible linea de flujo de inyeccion o rayon) y pequena grieta junto al agujero; no confirmado como defecto
+IMG_2704.jpeg,IMG_2704.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza que 2691-2695: linea de puntos/raspaduras blanquecinas bajo el logo (posible linea de flujo de inyeccion o rayon) y pequena grieta junto al agujero; no confirmado como defecto
+IMG_2705.jpeg,IMG_2705.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza que 2691-2695: linea de puntos/raspaduras blanquecinas bajo el logo (posible linea de flujo de inyeccion o rayon) y pequena grieta junto al agujero; no confirmado como defecto
+IMG_2706.jpeg,IMG_2706.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza que 2691-2695: linea de puntos/raspaduras blanquecinas bajo el logo (posible linea de flujo de inyeccion o rayon) y pequena grieta junto al agujero; no confirmado como defecto
+IMG_2707.jpeg,IMG_2707.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza que 2691-2695: linea de puntos/raspaduras blanquecinas bajo el logo (posible linea de flujo de inyeccion o rayon) y pequena grieta junto al agujero; no confirmado como defecto
+IMG_2709.jpeg,IMG_2709.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza que 2691-2695: linea de puntos/raspaduras blanquecinas bajo el logo (posible linea de flujo de inyeccion o rayon) y pequena grieta junto al agujero; no confirmado como defecto
+IMG_2710.jpeg,IMG_2710.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza que 2691-2695: linea de puntos/raspaduras blanquecinas bajo el logo (posible linea de flujo de inyeccion o rayon) y pequena grieta junto al agujero; no confirmado como defecto
+IMG_2711.jpeg,IMG_2711.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza M031 (vista girada): linea de raspaduras blanquecinas bajo el agujero; no confirmado
+IMG_2712.jpeg,IMG_2712.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza M031 (vista girada): linea de raspaduras blanquecinas bajo el agujero; no confirmado
+IMG_2713.jpeg,IMG_2713.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza M031 (vista girada): linea de raspaduras blanquecinas bajo el agujero; no confirmado
+IMG_2714.jpeg,IMG_2714.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza M031 (vista girada): linea de raspaduras blanquecinas bajo el agujero; no confirmado
+IMG_2715.jpeg,IMG_2715.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza M031 (vista girada): linea de raspaduras blanquecinas bajo el agujero; no confirmado
+IMG_2716.jpeg,IMG_2716.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza M031 (vista girada): linea de raspaduras blanquecinas bajo el agujero; no confirmado
+IMG_2717.jpeg,IMG_2717.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza M031 (vista girada): linea de raspaduras blanquecinas bajo el agujero; no confirmado
+IMG_2718.jpeg,IMG_2718.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza M031 (vista girada): linea de raspaduras blanquecinas bajo el agujero; no confirmado
+IMG_2719.jpeg,IMG_2719.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza M031 (vista girada): linea de raspaduras blanquecinas bajo el agujero; no confirmado
+IMG_2720.jpeg,IMG_2720.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza M031 (vista girada): linea de raspaduras blanquecinas bajo el agujero; no confirmado
+IMG_2721.jpeg,IMG_2721.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza M031 (vista girada): linea de raspaduras blanquecinas bajo el agujero; no confirmado
+IMG_2722.jpeg,IMG_2722.jpeg,DUDOSO,baja,M031,Sin clasificar,,revisar,,0,,sin clasificar; misma pieza M031 (vista girada): linea de raspaduras blanquecinas bajo el agujero; no confirmado
+IMG_2725.jpeg,IMG_2725.jpeg,OTRO_DEFECTO,media,M032,Sin clasificar,,entrenar_positivo,train,1,0 0.4521 0.5351 0.1655 0.0944,"sin clasificar; modelo con remaches: remache central descentrado con crater (igual que M008, posiblemente la misma pieza)"
+IMG_2726.jpeg,IMG_2726.jpeg,OTRO_DEFECTO,media,M032,Sin clasificar,,entrenar_positivo,train,1,0 0.4324 0.5242 0.1640 0.0929,"sin clasificar; modelo con remaches: remache central descentrado con crater (igual que M008, posiblemente la misma pieza)"
+IMG_2727.jpeg,IMG_2727.jpeg,OTRO_DEFECTO,media,M032,Sin clasificar,,entrenar_positivo,train,1,0 0.4571 0.5215 0.1625 0.0855,sin clasificar; remache central descentrado con crater
+IMG_2728.jpeg,IMG_2728.jpeg,OTRO_DEFECTO,media,M032,Sin clasificar,,entrenar_positivo,train,1,0 0.4904 0.5256 0.1579 0.0758,sin clasificar; remache central descentrado con crater
+IMG_2729.jpeg,IMG_2729.jpeg,OTRO_DEFECTO,media,M032,Sin clasificar,,entrenar_positivo,train,1,0 0.4667 0.5227 0.1600 0.0844,sin clasificar; remache central descentrado con crater
+IMG_2730.jpeg,IMG_2730.jpeg,BUENO,alta,M033,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo con remaches centrados, sin defectos visibles"
+IMG_2731.jpeg,IMG_2731.jpeg,BUENO,alta,M033,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo con remaches centrados, sin defectos visibles"
+IMG_2732.jpeg,IMG_2732.jpeg,BUENO,alta,M033,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo con remaches centrados, sin defectos visibles"
+IMG_2733.jpeg,IMG_2733.jpeg,BUENO,alta,M033,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo con remaches centrados, sin defectos visibles"
+IMG_2734.jpeg,IMG_2734.jpeg,BUENO,alta,M033,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo con remaches centrados, sin defectos visibles"
+IMG_2735.jpeg,IMG_2735.jpeg,BUENO,alta,M033,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo con remaches centrados, sin defectos visibles"
+IMG_2736.jpeg,IMG_2736.jpeg,MAL_DESBARBADO,baja,M034,Mal desbarbado,si,revisar_caja_baja_certeza,,1,0 0.5584 0.5092 0.0788 0.0490,algo desenfocada; vista de canto: escama amarillenta de material sobresaliendo del borde
+IMG_2737.jpeg,IMG_2737.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.6140 0.5711 0.0746 0.0472,algo desenfocada; vista de canto: escama amarillenta de material sobresaliendo del borde
+IMG_2738.jpeg,IMG_2738.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.5733 0.5985 0.0695 0.0386,vista de canto: escama amarillenta de material sobresaliendo del borde
+IMG_2739.jpeg,IMG_2739.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.5736 0.5984 0.0715 0.0501,vista de canto: escama amarillenta de material sobresaliendo del borde
+IMG_2740.jpeg,IMG_2740.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.5804 0.6067 0.0671 0.0483,vista de canto: escama amarillenta de material sobresaliendo del borde
+IMG_2741.jpeg,IMG_2741.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.5658 0.5916 0.1030 0.0680,misma pieza que 2736-2740: escama/rebaba amarillenta sobresaliendo junto al remache central (hundido)
+IMG_2742.jpeg,IMG_2742.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.5710 0.5960 0.1153 0.0788,misma pieza que 2736-2740: escama/rebaba amarillenta sobresaliendo junto al remache central (hundido)
+IMG_2743.jpeg,IMG_2743.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.5845 0.5853 0.1007 0.0825,misma pieza que 2736-2740: escama/rebaba amarillenta sobresaliendo junto al remache central (hundido)
+IMG_2744.jpeg,IMG_2744.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.5947 0.5970 0.1045 0.0865,misma pieza que 2736-2740: escama/rebaba amarillenta sobresaliendo junto al remache central (hundido)
+IMG_2745.jpeg,IMG_2745.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.5850 0.6088 0.1088 0.0922,misma pieza que 2736-2740: escama/rebaba amarillenta sobresaliendo junto al remache central (hundido)
+IMG_2746.jpeg,IMG_2746.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.6270 0.6004 0.1128 0.1001,misma pieza que 2736-2740: escama/rebaba amarillenta sobresaliendo junto al remache central (hundido)
+IMG_2747.jpeg,IMG_2747.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.5681 0.5933 0.1134 0.0857,misma pieza que 2736-2740: escama/rebaba amarillenta sobresaliendo junto al remache central (hundido)
+IMG_2748.jpeg,IMG_2748.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.4359 0.5507 0.1168 0.0875,misma pieza que 2736-2740: escama/rebaba amarillenta sobresaliendo junto al remache central (hundido)
+IMG_2749.jpeg,IMG_2749.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.4474 0.5174 0.1235 0.0900,misma pieza que 2736-2740: escama/rebaba amarillenta sobresaliendo junto al remache central (hundido)
+IMG_2750.jpeg,IMG_2750.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.4043 0.4944 0.1226 0.0879,misma pieza que 2736-2740: escama/rebaba amarillenta sobresaliendo junto al remache central (hundido)
+IMG_2751.jpeg,IMG_2751.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.5184 0.4668 0.1132 0.0813,misma pieza que 2736-2740: escama/rebaba amarillenta sobresaliendo junto al remache central (hundido)
+IMG_2752.jpeg,IMG_2752.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.4822 0.4700 0.1099 0.0769,misma pieza que 2736-2740: escama/rebaba amarillenta sobresaliendo junto al remache central (hundido)
+IMG_2753.jpeg,IMG_2753.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.4480 0.4685 0.0970 0.0727,misma pieza que 2736-2740: escama/rebaba amarillenta sobresaliendo junto al remache central (hundido)
+IMG_2754.jpeg,IMG_2754.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.4052 0.4661 0.0675 0.0805,misma pieza que 2736-2740: escama/rebaba amarillenta sobresaliendo junto al remache central (hundido)
+IMG_2755.jpeg,IMG_2755.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.3736 0.4846 0.1040 0.0994,desenfocada; vista de canto: escama amarillenta sobresaliendo del borde
+IMG_2756.jpeg,IMG_2756.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.4100 0.5204 0.1125 0.0880,vista de canto: escama amarillenta sobresaliendo del borde
+IMG_2757.jpeg,IMG_2757.jpeg,MAL_DESBARBADO,media,M034,Mal desbarbado,si,entrenar_positivo,val,1,0 0.4013 0.5604 0.1107 0.0838,vista de canto: escama amarillenta sobresaliendo del borde
+IMG_2758.jpeg,IMG_2758.jpeg,MAL_DESBARBADO,baja,M034,Mal desbarbado,si,revisar_sin_caja,,0,,vista del canto opuesto; la rebaba no se ve en esta toma (no usar como positivo sin caja)
+IMG_2759.jpeg,IMG_2759.jpeg,DUDOSO,baja,M034,Sin clasificar,,revisar,,0,,"sin clasificar; vista de canto, no se ve defecto en esta cara"
+IMG_2760.jpeg,IMG_2760.jpeg,BUENO,alta,M035,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; remaches centrados, sin defectos visibles"
+IMG_2761.jpeg,IMG_2761.jpeg,BUENO,alta,M035,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; remaches centrados, sin defectos visibles"
+IMG_2762.jpeg,IMG_2762.jpeg,BUENO,alta,M035,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; remaches centrados, sin defectos visibles"
+IMG_2763.jpeg,IMG_2763.jpeg,BUENO,alta,M035,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; remaches centrados, sin defectos visibles"
+IMG_2764.jpeg,IMG_2764.jpeg,BUENO,alta,M035,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; remaches centrados, sin defectos visibles"
+IMG_2765.jpeg,IMG_2765.jpeg,BUENO,alta,M035,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; remaches centrados, sin defectos visibles"
+IMG_2766.jpeg,IMG_2766.jpeg,BUENO,alta,M035,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; remaches centrados, sin defectos visibles"
+IMG_2767.jpeg,IMG_2767.jpeg,BUENO,alta,M036,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; remaches centrados, sin defectos visibles"
+IMG_2768.jpeg,IMG_2768.jpeg,BUENO,alta,M036,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; remaches centrados, sin defectos visibles"
+IMG_2769.jpeg,IMG_2769.jpeg,DUDOSO,baja,M037,Sin clasificar,,revisar,,0,,"sin clasificar; foto mas lejana, no se aprecia el pomo con detalle"
+IMG_2770.jpeg,IMG_2770.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.3635 0.7651 0.1434 0.0957,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo (faltante de material); no veo hundimientos en la cara
+IMG_2771.jpeg,IMG_2771.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.3502 0.7523 0.1596 0.1036,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo (faltante de material); no veo hundimientos en la cara
+IMG_2772.jpeg,IMG_2772.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.3035 0.7551 0.1513 0.1084,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo (faltante de material); no veo hundimientos en la cara
+IMG_2773.jpeg,IMG_2773.jpeg,MAL_INYECTADO,media,M038,Sin clasificar,,entrenar_positivo,train,1,0 0.2955 0.7435 0.1496 0.1094,sin clasificar; borde del pomo roto/agrietado junto al remache del pomo (faltante de material); no veo hundimientos en la cara
+IMG_2774.jpeg,IMG_2774.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.2877 0.7201 0.1525 0.1121,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo (faltante de material); no veo hundimientos en la cara
+IMG_2775.jpeg,IMG_2775.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.2927 0.7048 0.1525 0.1130,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo (faltante de material); no veo hundimientos en la cara
+IMG_2776.jpeg,IMG_2776.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.3085 0.6655 0.1551 0.1155,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo (faltante de material); no veo hundimientos en la cara
+IMG_2777.jpeg,IMG_2777.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.2418 0.6902 0.1552 0.1162,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo (faltante de material); no veo hundimientos en la cara
+IMG_2778.jpeg,IMG_2778.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.2043 0.6719 0.1564 0.1174,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo (faltante de material); no veo hundimientos en la cara
+IMG_2779.jpeg,IMG_2779.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.1701 0.6191 0.1563 0.1182,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo (faltante de material); no veo hundimientos en la cara
+IMG_2780.jpeg,IMG_2780.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.1828 0.5517 0.1493 0.1146,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo (faltante de material); no veo hundimientos en la cara
+IMG_2781.jpeg,IMG_2781.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.1576 0.5274 0.1484 0.1149,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo (faltante de material); no veo hundimientos en la cara
+IMG_2782.jpeg,IMG_2782.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.1787 0.4965 0.1395 0.1087,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo (faltante de material); no veo hundimientos en la cara
+IMG_2783.jpeg,IMG_2783.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.1762 0.4834 0.1235 0.0964,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo
+IMG_2784.jpeg,IMG_2784.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.2022 0.4670 0.1008 0.0793,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo
+IMG_2785.jpeg,IMG_2785.jpeg,MAL_INYECTADO,baja,M038,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; pieza girada (pomo arriba a la derecha); el dano del pomo no se distingue bien a esta escala, revisar"
+IMG_2786.jpeg,IMG_2786.jpeg,MAL_INYECTADO,baja,M038,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; foto movida; pieza girada (pomo arriba a la derecha); el dano del pomo no se distingue bien a esta escala, revisar"
+IMG_2787.jpeg,IMG_2787.jpeg,MAL_INYECTADO,baja,M038,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; pieza girada (pomo arriba a la derecha); el dano del pomo no se distingue bien a esta escala, revisar"
+IMG_2788.jpeg,IMG_2788.jpeg,MAL_INYECTADO,baja,M038,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; pieza girada (pomo arriba a la derecha); el dano del pomo no se distingue bien a esta escala, revisar"
+IMG_2789.jpeg,IMG_2789.jpeg,MAL_INYECTADO,baja,M038,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; pieza girada (pomo arriba a la derecha); el dano del pomo no se distingue bien a esta escala, revisar"
+IMG_2790.jpeg,IMG_2790.jpeg,MAL_INYECTADO,baja,M038,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; pieza girada (pomo arriba a la derecha); el dano del pomo no se distingue bien a esta escala, revisar"
+IMG_2791.jpeg,IMG_2791.jpeg,MAL_INYECTADO,baja,M038,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; pieza girada (pomo arriba a la derecha); el dano del pomo no se distingue bien a esta escala, revisar"
+IMG_2792.jpeg,IMG_2792.jpeg,MAL_INYECTADO,baja,M038,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; pieza girada (pomo arriba a la derecha); el dano del pomo no se distingue bien a esta escala, revisar"
+IMG_2793.jpeg,IMG_2793.jpeg,MAL_INYECTADO,baja,M038,Sin clasificar,,revisar_sin_caja,,0,,"sin clasificar; pieza girada (pomo arriba a la derecha); el dano del pomo no se distingue bien a esta escala, revisar"
+IMG_2794.jpeg,IMG_2794.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.0479 0.4515 0.0959 0.0898,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo
+IMG_2795.jpeg,IMG_2795.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.0325 0.5732 0.0650 0.1054,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo
+IMG_2796.jpeg,IMG_2796.jpeg,MAL_INYECTADO,media,M038,Abolladura,no,entrenar_positivo,train,1,0 0.0574 0.6137 0.1148 0.1204,estaba en Abolladura; borde del pomo roto/agrietado junto al remache del pomo
+IMG_2797.jpeg,IMG_2797.jpeg,MAL_INYECTADO,media,M039,Abolladura,no,entrenar_positivo,train,1,0 0.1480 0.6979 0.1507 0.1134,estaba en Abolladura; muesca/rotura en el borde del pomo junto al remache
+IMG_2798.jpeg,IMG_2798.jpeg,MAL_INYECTADO,media,M039,Abolladura,no,entrenar_positivo,train,1,0 0.3655 0.7645 0.1459 0.1083,estaba en Abolladura; muesca/rotura en el borde del pomo junto al remache
+IMG_2799.jpeg,IMG_2799.jpeg,MAL_INYECTADO,media,M039,Abolladura,no,entrenar_positivo,train,1,0 0.2858 0.7615 0.1339 0.0948,estaba en Abolladura; muesca/rotura en el borde del pomo junto al remache
+IMG_2800.jpeg,IMG_2800.jpeg,MAL_INYECTADO,media,M039,Abolladura,no,entrenar_positivo,train,1,0 0.3210 0.7726 0.1236 0.0818,estaba en Abolladura; muesca/rotura en el borde del pomo junto al remache
+IMG_2801.jpeg,IMG_2801.jpeg,MAL_INYECTADO,media,M039,Abolladura,no,entrenar_positivo,train,1,0 0.3912 0.7677 0.1155 0.0793,estaba en Abolladura; muesca/rotura en el borde del pomo junto al remache
+IMG_2802.jpeg,IMG_2802.jpeg,MAL_INYECTADO,media,M039,Abolladura,no,entrenar_positivo,train,1,0 0.3816 0.7676 0.1178 0.0780,estaba en Abolladura; muesca/rotura en el borde del pomo junto al remache
+IMG_2803.jpeg,IMG_2803.jpeg,MAL_INYECTADO,media,M039,Abolladura,no,entrenar_positivo,train,1,0 0.3588 0.7717 0.1218 0.0825,estaba en Abolladura; muesca/rotura en el borde del pomo junto al remache
+IMG_2804.jpeg,IMG_2804.jpeg,MAL_INYECTADO,media,M039,Abolladura,no,entrenar_positivo,train,1,0 0.3900 0.7182 0.1152 0.0802,estaba en Abolladura; muesca/rotura en el borde del pomo junto al remache
+IMG_2805.jpeg,IMG_2805.jpeg,MAL_INYECTADO,media,M039,Abolladura,no,entrenar_positivo,train,1,0 0.4138 0.8292 0.1372 0.0930,estaba en Abolladura; muesca/rotura en el borde del pomo junto al remache
+IMG_2806.jpeg,IMG_2806.jpeg,MAL_INYECTADO,media,M039,Abolladura,no,entrenar_positivo,train,1,0 0.4670 0.8766 0.1428 0.0997,estaba en Abolladura; muesca/rotura en el borde del pomo junto al remache
+IMG_2807.jpeg,IMG_2807.jpeg,MAL_INYECTADO,media,M039,Abolladura,no,entrenar_positivo,train,1,0 0.3800 0.8446 0.1415 0.0988,estaba en Abolladura; muesca/rotura en el borde del pomo junto al remache
+IMG_2808.jpeg,IMG_2808.jpeg,MAL_INYECTADO,baja,M039,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; vista oblicua, el dano del pomo no se distingue con claridad"
+IMG_2809.jpeg,IMG_2809.jpeg,MAL_INYECTADO,baja,M039,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; vista oblicua, el dano del pomo no se distingue con claridad"
+IMG_2810.jpeg,IMG_2810.jpeg,MAL_INYECTADO,baja,M039,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; vista oblicua, el dano del pomo no se distingue con claridad"
+IMG_2811.jpeg,IMG_2811.jpeg,MAL_INYECTADO,media,M040,Abolladura,no,entrenar_positivo,train,1,0 0.3662 0.2599 0.1033 0.1058,estaba en Abolladura; borde de la cacha junto a la hoja desgarrado/irregular (material faltante o mal rebabado); no veo hundimientos
+IMG_2812.jpeg,IMG_2812.jpeg,MAL_INYECTADO,media,M040,Abolladura,no,entrenar_positivo,train,1,0 0.4138 0.2535 0.0994 0.1058,estaba en Abolladura; borde de la cacha junto a la hoja desgarrado/irregular (material faltante o mal rebabado); no veo hundimientos
+IMG_2813.jpeg,IMG_2813.jpeg,MAL_INYECTADO,media,M040,Sin clasificar,,entrenar_positivo,train,1,0 0.4169 0.2658 0.1015 0.1060,sin clasificar; borde de la cacha junto a la hoja desgarrado/irregular (material faltante o mal rebabado); no veo hundimientos
+IMG_2814.jpeg,IMG_2814.jpeg,MAL_INYECTADO,media,M040,Abolladura,no,entrenar_positivo,train,1,0 0.4035 0.2595 0.1015 0.1079,estaba en Abolladura; borde de la cacha junto a la hoja desgarrado/irregular (material faltante o mal rebabado); no veo hundimientos
+IMG_2815.jpeg,IMG_2815.jpeg,MAL_INYECTADO,media,M040,Abolladura,no,entrenar_positivo,train,1,0 0.3852 0.2398 0.0981 0.1088,estaba en Abolladura; borde de la cacha junto a la hoja desgarrado/irregular (material faltante o mal rebabado); no veo hundimientos
+IMG_2816.jpeg,IMG_2816.jpeg,MAL_INYECTADO,media,M040,Abolladura,no,entrenar_positivo,train,1,0 0.4732 0.2228 0.1622 0.1096,estaba en Abolladura; borde de la cacha junto a la hoja desgarrado/irregular (material faltante o mal rebabado); no veo hundimientos
+IMG_2817.jpeg,IMG_2817.jpeg,MAL_INYECTADO,media,M040,Abolladura,no,entrenar_positivo,train,1,0 0.5285 0.2381 0.1701 0.0729,estaba en Abolladura; borde de la cacha junto a la hoja desgarrado/irregular (material faltante o mal rebabado); no veo hundimientos
+IMG_2818.jpeg,IMG_2818.jpeg,MAL_INYECTADO,baja,M040,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; borde de la cacha junto a la hoja desgarrado/irregular (material faltante o mal rebabado); no veo hundimientos; caja no verificada, revisar"
+IMG_2819.jpeg,IMG_2819.jpeg,MAL_INYECTADO,media,M040,Abolladura,no,entrenar_positivo,train,1,0 0.5119 0.2531 0.1141 0.1309,estaba en Abolladura; borde de la cacha junto a la hoja desgarrado/irregular (material faltante o mal rebabado); no veo hundimientos
+IMG_2820.jpeg,IMG_2820.jpeg,MAL_INYECTADO,baja,M041,Sin clasificar,,revisar_caja_baja_certeza,,1,0 0.6361 0.2754 0.1040 0.1164,sin clasificar; borde derecho cerca de la guarda ligeramente desgarrado
+IMG_2821.jpeg,IMG_2821.jpeg,MAL_INYECTADO,baja,M041,Sin clasificar,,revisar_caja_baja_certeza,,1,0 0.5894 0.2704 0.1022 0.1199,sin clasificar; borde derecho cerca de la guarda ligeramente desgarrado
+IMG_2822.jpeg,IMG_2822.jpeg,MAL_INYECTADO,baja,M041,Sin clasificar,,revisar_caja_baja_certeza,,1,0 0.6329 0.2876 0.0994 0.1175,sin clasificar; borde derecho cerca de la guarda ligeramente desgarrado
+IMG_2823.jpeg,IMG_2823.jpeg,MAL_INYECTADO,baja,M041,Sin clasificar,,revisar_caja_baja_certeza,,1,0 0.5882 0.3000 0.1006 0.1174,sin clasificar; borde derecho cerca de la guarda ligeramente desgarrado
+IMG_2824.jpeg,IMG_2824.jpeg,MAL_INYECTADO,baja,M041,Sin clasificar,,revisar_caja_baja_certeza,,1,0 0.5794 0.2989 0.1010 0.1169,sin clasificar; borde derecho cerca de la guarda ligeramente desgarrado
+IMG_2825.jpeg,IMG_2825.jpeg,MAL_INYECTADO,baja,M041,Sin clasificar,,revisar_sin_caja,,0,,"sin clasificar; vista oblicua, borde superior derecho no se distingue bien"
+IMG_2826.jpeg,IMG_2826.jpeg,MAL_INYECTADO,baja,M041,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; vista oblicua, borde superior irregular poco visible"
+IMG_2827.jpeg,IMG_2827.jpeg,MAL_INYECTADO,media,M041,Abolladura,no,entrenar_positivo,val,1,0 0.6125 0.3360 0.0882 0.1011,estaba en Abolladura; muesca en el borde derecho junto a la guarda
+IMG_2828.jpeg,IMG_2828.jpeg,NO_UTILIZABLE,alta,M041,Abolladura,no,excluir,,0,,la mano tapa casi toda la cacha
+IMG_2830.jpeg,IMG_2830.jpeg,DUDOSO,baja,M042,Abolladura,no,revisar,,0,,estaba en Abolladura; borde inferior junto al pomo con raspaduras blanquecinas y canto aspero (posible mal desbarbado o rayones); no veo hundimientos claros
+IMG_2831.jpeg,IMG_2831.jpeg,DUDOSO,baja,M042,Abolladura,no,revisar,,0,,estaba en Abolladura; borde inferior junto al pomo con raspaduras blanquecinas y canto aspero (posible mal desbarbado o rayones); no veo hundimientos claros
+IMG_2832.jpeg,IMG_2832.jpeg,DUDOSO,baja,M042,Abolladura,no,revisar,,0,,estaba en Abolladura; borde inferior junto al pomo con raspaduras blanquecinas y canto aspero (posible mal desbarbado o rayones); no veo hundimientos claros
+IMG_2833.jpeg,IMG_2833.jpeg,DUDOSO,baja,M042,Abolladura,no,revisar,,0,,estaba en Abolladura; borde inferior junto al pomo con raspaduras blanquecinas y canto aspero (posible mal desbarbado o rayones); no veo hundimientos claros
+IMG_2834.jpeg,IMG_2834.jpeg,DUDOSO,baja,M042,Abolladura,no,revisar,,0,,estaba en Abolladura; borde inferior junto al pomo con raspaduras blanquecinas y canto aspero (posible mal desbarbado o rayones); no veo hundimientos claros
+IMG_2835.jpeg,IMG_2835.jpeg,DUDOSO,baja,M042,Abolladura,no,revisar,,0,,estaba en Abolladura; borde inferior junto al pomo con raspaduras blanquecinas y canto aspero (posible mal desbarbado o rayones); no veo hundimientos claros
+IMG_2836.jpeg,IMG_2836.jpeg,DUDOSO,baja,M042,Abolladura,no,revisar,,0,,estaba en Abolladura; borde inferior junto al pomo con raspaduras blanquecinas y canto aspero (posible mal desbarbado o rayones); no veo hundimientos claros
+IMG_2837.jpeg,IMG_2837.jpeg,DUDOSO,baja,M042,Abolladura,no,revisar,,0,,estaba en Abolladura; borde inferior junto al pomo con raspaduras blanquecinas y canto aspero (posible mal desbarbado o rayones); no veo hundimientos claros
+IMG_2838.jpeg,IMG_2838.jpeg,DUDOSO,baja,M042,Abolladura,no,revisar,,0,,estaba en Abolladura; foto algo movida; borde inferior junto al pomo con raspaduras blanquecinas y canto aspero (posible mal desbarbado o rayones); no veo hundimientos claros
+IMG_2839.jpeg,IMG_2839.jpeg,DUDOSO,baja,M042,Abolladura,no,revisar,,0,,estaba en Abolladura; foto algo movida; borde inferior junto al pomo con raspaduras blanquecinas y canto aspero (posible mal desbarbado o rayones); no veo hundimientos claros
+IMG_2840.jpeg,IMG_2840.jpeg,MAL_INYECTADO,baja,M040,Sin clasificar,,revisar_sin_caja,,0,,"sin clasificar; vista oblicua: posible desgarro en el extremo junto a la hoja, poco claro"
+IMG_2841.jpeg,IMG_2841.jpeg,MAL_INYECTADO,baja,M040,Sin clasificar,,revisar_sin_caja,,0,,"sin clasificar; vista oblicua, borde superior irregular poco claro"
+IMG_2842.jpeg,IMG_2842.jpeg,NO_UTILIZABLE,alta,SIN_ID,Abolladura,no,excluir,,0,,"muy desenfocada, no se distingue la pieza (estaba en Abolladura)"
+IMG_2843.jpeg,IMG_2843.jpeg,MAL_INYECTADO,baja,M040,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; vista oblicua, borde superior irregular"
+IMG_2844.jpeg,IMG_2844.jpeg,NO_UTILIZABLE,alta,SIN_ID,Abolladura,no,excluir,,0,,"muy desenfocada, no se distingue la pieza (estaba en Abolladura)"
+IMG_2845.jpeg,IMG_2845.jpeg,DUDOSO,baja,M040,Abolladura,no,revisar,,0,,"estaba en Abolladura; vista oblicua, no veo defecto claro"
+IMG_2846.jpeg,IMG_2846.jpeg,DUDOSO,baja,M040,Abolladura,no,revisar,,0,,"estaba en Abolladura; vista oblicua muy cercana, no veo defecto claro"
+IMG_2847.jpeg,IMG_2847.jpeg,NO_UTILIZABLE,media,M040,Sin clasificar,,excluir,,0,,foto movida/desenfocada
+IMG_2850.jpeg,IMG_2850.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_caja_baja_certeza,,1,0 0.5904 0.1037 0.1586 0.2074,estaba en Abolladura; modelo granulado: tira de material oscuro pegada al lomo de la hoja saliendo de la cacha (posible rebaba de inyeccion o pieza suelta ajena); no veo hundimientos
+IMG_2851.jpeg,IMG_2851.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_caja_baja_certeza,,1,0 0.5907 0.0968 0.1330 0.1936,estaba en Abolladura; modelo granulado: tira de material oscuro pegada al lomo de la hoja saliendo de la cacha (posible rebaba de inyeccion o pieza suelta ajena); no veo hundimientos
+IMG_2852.jpeg,IMG_2852.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_caja_baja_certeza,,1,0 0.5035 0.0928 0.1424 0.1855,estaba en Abolladura; modelo granulado: tira de material oscuro pegada al lomo de la hoja saliendo de la cacha (posible rebaba de inyeccion o pieza suelta ajena); no veo hundimientos
+IMG_2853.jpeg,IMG_2853.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_caja_baja_certeza,,1,0 0.4688 0.0905 0.1404 0.1810,estaba en Abolladura; modelo granulado: tira de material oscuro pegada al lomo de la hoja saliendo de la cacha (posible rebaba de inyeccion o pieza suelta ajena); no veo hundimientos
+IMG_2854.jpeg,IMG_2854.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_caja_baja_certeza,,1,0 0.5915 0.1009 0.1442 0.2018,estaba en Abolladura; modelo granulado: tira de material oscuro pegada al lomo de la hoja saliendo de la cacha (posible rebaba de inyeccion o pieza suelta ajena); no veo hundimientos
+IMG_2855.jpeg,IMG_2855.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_caja_baja_certeza,,1,0 0.6856 0.1129 0.1746 0.2259,estaba en Abolladura; modelo granulado: tira de material oscuro pegada al lomo de la hoja saliendo de la cacha (posible rebaba de inyeccion o pieza suelta ajena); no veo hundimientos
+IMG_2856.jpeg,IMG_2856.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_caja_baja_certeza,,1,0 0.7100 0.1322 0.1936 0.2644,estaba en Abolladura; tira de material oscuro saliendo de la cacha junto al lomo de la hoja (posible rebaba)
+IMG_2858.jpeg,IMG_2858.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_caja_baja_certeza,,1,0 0.7074 0.1077 0.1439 0.2153,estaba en Abolladura; tira de material oscuro saliendo de la cacha junto al lomo de la hoja (posible rebaba)
+IMG_2859.jpeg,IMG_2859.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_caja_baja_certeza,,1,0 0.7329 0.1597 0.1468 0.2428,estaba en Abolladura; tira de material oscuro saliendo de la cacha junto al lomo de la hoja (posible rebaba)
+IMG_2860.jpeg,IMG_2860.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_caja_baja_certeza,,1,0 0.7150 0.1540 0.1507 0.2547,estaba en Abolladura; tira de material oscuro saliendo de la cacha junto al lomo de la hoja (posible rebaba)
+IMG_2857.jpeg,IMG_2857.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_caja_baja_certeza,,1,0 0.6356 0.0613 0.1140 0.1227,estaba en Abolladura; la tira se ve apenas en la esquina superior derecha
+IMG_2861.jpeg,IMG_2861.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; pequena espiga/rebaba en el borde derecho junto a la hoja; no veo hundimientos; espiga muy pequena, sin caja: revisar"
+IMG_2862.jpeg,IMG_2862.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; pequena espiga/rebaba en el borde derecho junto a la hoja; no veo hundimientos; espiga muy pequena, sin caja: revisar"
+IMG_2863.jpeg,IMG_2863.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; pequena espiga/rebaba en el borde derecho junto a la hoja; no veo hundimientos; espiga muy pequena, sin caja: revisar"
+IMG_2864.jpeg,IMG_2864.jpeg,MAL_DESBARBADO,baja,M043,Sin clasificar,,revisar_sin_caja,,0,,"sin clasificar; pequena espiga/rebaba en el borde derecho junto a la hoja; no veo hundimientos; espiga muy pequena, sin caja: revisar"
+IMG_2865.jpeg,IMG_2865.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; pequena espiga/rebaba en el borde derecho junto a la hoja; no veo hundimientos; espiga muy pequena, sin caja: revisar"
+IMG_2866.jpeg,IMG_2866.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; pequena espiga/rebaba en el borde derecho junto a la hoja; no veo hundimientos; espiga muy pequena, sin caja: revisar"
+IMG_2867.jpeg,IMG_2867.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; pequena espiga/rebaba en el borde derecho junto a la hoja; no veo hundimientos; espiga muy pequena, sin caja: revisar"
+IMG_2868.jpeg,IMG_2868.jpeg,MAL_DESBARBADO,baja,M043,Abolladura,no,revisar_sin_caja,,0,,"estaba en Abolladura; pequena espiga/rebaba en el borde derecho junto a la hoja; no veo hundimientos; espiga muy pequena, sin caja: revisar"
+IMG_2869.jpeg,IMG_2869.jpeg,MAL_DESBARBADO,baja,M043,Sin clasificar,,revisar_caja_baja_certeza,,1,0 0.1759 0.1318 0.2108 0.2637,"sin clasificar; tira oscura junto al lomo de la hoja, arriba a la izquierda"
+IMG_2870.jpeg,IMG_2870.jpeg,MAL_DESBARBADO,baja,M043,Sin clasificar,,revisar_caja_baja_certeza,,1,0 0.2262 0.1284 0.1892 0.2242,sin clasificar; misma pieza que 2850-2869 por la otra cara: tira de material oscuro junto al lomo de la hoja
+IMG_2871.jpeg,IMG_2871.jpeg,MAL_DESBARBADO,baja,M043,Sin clasificar,,revisar_caja_baja_certeza,,1,0 0.3251 0.1813 0.2069 0.2070,sin clasificar; misma pieza que 2850-2869 por la otra cara: tira de material oscuro junto al lomo de la hoja
+IMG_2872.jpeg,IMG_2872.jpeg,MAL_DESBARBADO,baja,M043,Sin clasificar,,revisar_caja_baja_certeza,,1,0 0.3772 0.1598 0.2177 0.2124,sin clasificar; misma pieza que 2850-2869 por la otra cara: tira de material oscuro junto al lomo de la hoja
+IMG_2873.jpeg,IMG_2873.jpeg,MAL_DESBARBADO,baja,M043,Sin clasificar,,revisar_caja_baja_certeza,,1,0 0.5103 0.1165 0.2020 0.1948,sin clasificar; misma pieza que 2850-2869 por la otra cara: tira de material oscuro junto al lomo de la hoja
+IMG_2874.jpeg,IMG_2874.jpeg,MAL_DESBARBADO,baja,M043,Sin clasificar,,revisar_caja_baja_certeza,,1,0 0.5384 0.0978 0.1982 0.1914,sin clasificar; misma pieza que 2850-2869 por la otra cara: tira de material oscuro junto al lomo de la hoja
+IMG_2875.jpeg,IMG_2875.jpeg,MAL_DESBARBADO,baja,M043,Sin clasificar,,revisar_caja_baja_certeza,,1,0 0.5081 0.0950 0.1942 0.1901,sin clasificar; misma pieza que 2850-2869 por la otra cara: tira de material oscuro junto al lomo de la hoja
+IMG_2876.jpeg,IMG_2876.jpeg,MAL_DESBARBADO,baja,M043,Sin clasificar,,revisar_caja_baja_certeza,,1,0 0.4397 0.1107 0.1923 0.1946,sin clasificar; misma pieza que 2850-2869 por la otra cara: tira de material oscuro junto al lomo de la hoja
+IMG_2877.jpeg,IMG_2877.jpeg,MAL_DESBARBADO,baja,M043,Sin clasificar,,revisar_caja_baja_certeza,,1,0 0.4920 0.1372 0.1609 0.1146,sin clasificar; misma pieza que 2850-2869 por la otra cara: tira de material oscuro junto al lomo de la hoja
+IMG_2878.jpeg,IMG_2878.jpeg,MAL_DESBARBADO,baja,M043,Sin clasificar,,revisar_caja_baja_certeza,,1,0 0.4821 0.0759 0.1668 0.1233,sin clasificar; misma pieza que 2850-2869 por la otra cara: tira de material oscuro junto al lomo de la hoja
+IMG_5264.HEIC,IMG_5264.HEIC,DUDOSO,baja,M044,Sin clasificar,,revisar,,0,,"sin clasificar; vista lejana del canto, no se ve defecto"
+IMG_5265.HEIC,IMG_5265.HEIC,DUDOSO,baja,M044,Sin clasificar,,revisar,,0,,"sin clasificar; vista del canto texturizado, no se ve defecto claro"
+IMG_5266.HEIC,IMG_5266.HEIC,DUDOSO,baja,M044,Sin clasificar,,revisar,,0,,sin clasificar; vista lejana del canto con hoja; pieza pequena
+IMG_5267.HEIC,IMG_5267.HEIC,DUDOSO,baja,M044,Sin clasificar,,revisar,,0,,"sin clasificar; vista de canto sostenida en la mano, no se ve defecto"
+IMG_5268.HEIC,IMG_5268.HEIC,BUENO,baja,M044,Sin clasificar,,revisar,,0,,sin clasificar; vista oblicua de cacha texturizada sin defectos visibles a esta escala
+IMG_5269.HEIC,IMG_5269.HEIC,NO_UTILIZABLE,media,M046,Sin clasificar,,excluir,,0,,"sin clasificar; extremo del mango colgando de la mano, pieza muy pequena en la foto; no sirve para detectar defectos"
+IMG_5270.HEIC,IMG_5270.HEIC,NO_UTILIZABLE,media,M046,Sin clasificar,,excluir,,0,,"sin clasificar; extremo del mango colgando de la mano, pieza muy pequena en la foto; no sirve para detectar defectos"
+IMG_5271.HEIC,IMG_5271.HEIC,NO_UTILIZABLE,media,M046,Sin clasificar,,excluir,,0,,"sin clasificar; extremo del mango colgando de la mano, pieza muy pequena en la foto; no sirve para detectar defectos"
+IMG_5272.HEIC,IMG_5272.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5273.HEIC,IMG_5273.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5274.HEIC,IMG_5274.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5275.HEIC,IMG_5275.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5276.HEIC,IMG_5276.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5277.HEIC,IMG_5277.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5278.HEIC,IMG_5278.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5279.HEIC,IMG_5279.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5280.HEIC,IMG_5280.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5281.HEIC,IMG_5281.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5282.HEIC,IMG_5282.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5283.HEIC,IMG_5283.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5284.HEIC,IMG_5284.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5285.HEIC,IMG_5285.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5286.HEIC,IMG_5286.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5287.HEIC,IMG_5287.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5288.HEIC,IMG_5288.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5289.HEIC,IMG_5289.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5290.HEIC,IMG_5290.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5291.HEIC,IMG_5291.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5292.HEIC,IMG_5292.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5293.HEIC,IMG_5293.HEIC,BUENO,media,M045,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; agujero con borde ligeramente irregular, probablemente normal"
+IMG_5294.HEIC,IMG_5294.HEIC,BUENO,alta,M045,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5295.HEIC,IMG_5295.HEIC,BUENO,media,M045,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; agujero con borde ligeramente irregular, probablemente normal"
+IMG_5296.HEIC,IMG_5296.HEIC,BUENO,media,M045,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; vista oblicua, sin defectos visibles"
+IMG_5297.HEIC,IMG_5297.HEIC,BUENO,media,M047,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; vista oblicua; linea fina en el canto izquierdo, probablemente linea de molde"
+IMG_5298.HEIC,IMG_5298.HEIC,BUENO,alta,M047,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; sin defectos visibles
+IMG_5299.HEIC,IMG_5299.HEIC,BUENO,alta,M047,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; sin defectos visibles
+IMG_5300.HEIC,IMG_5300.HEIC,BUENO,media,M047,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; agujero se ve parcialmente obstruido (posible reflejo), sin otros defectos visibles"
+IMG_5301.HEIC,IMG_5301.HEIC,BUENO,media,M047,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; agujero se ve parcialmente obstruido (posible reflejo), sin otros defectos visibles"
+IMG_5302.HEIC,IMG_5302.HEIC,BUENO,alta,M047,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; sin defectos visibles
+IMG_5303.HEIC,IMG_5303.HEIC,BUENO,alta,M047,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; sin defectos visibles
+IMG_5304.HEIC,IMG_5304.HEIC,BUENO,alta,M047,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; sin defectos visibles
+IMG_5305.HEIC,IMG_5305.HEIC,BUENO,alta,M047,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; sin defectos visibles
+IMG_5306.HEIC,IMG_5306.HEIC,BUENO,alta,M047,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; sin defectos visibles
+IMG_5307.HEIC,IMG_5307.HEIC,BUENO,media,M047,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; agujero se ve parcialmente obstruido (posible reflejo), sin otros defectos visibles"
+IMG_5308.HEIC,IMG_5308.HEIC,BUENO,media,M047,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; agujero se ve parcialmente obstruido (posible reflejo), sin otros defectos visibles"
+IMG_5309.HEIC,IMG_5309.HEIC,BUENO,media,M047,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; agujero se ve parcialmente obstruido (posible reflejo), sin otros defectos visibles"
+IMG_5310.HEIC,IMG_5310.HEIC,BUENO,media,M047,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; agujero se ve parcialmente obstruido (posible reflejo), sin otros defectos visibles"
+IMG_5311.HEIC,IMG_5311.HEIC,BUENO,alta,M048,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; sin defectos visibles
+IMG_5312.HEIC,IMG_5312.HEIC,BUENO,alta,M048,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; sin defectos visibles
+IMG_5313.HEIC,IMG_5313.HEIC,BUENO,alta,M048,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; sin defectos visibles
+IMG_5314.HEIC,IMG_5314.HEIC,BUENO,media,M048,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; vista oblicua, sin defectos visibles"
+IMG_5315.HEIC,IMG_5315.HEIC,BUENO,media,M048,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; vista oblicua, sin defectos visibles"
+IMG_5316.HEIC,IMG_5316.HEIC,BUENO,media,M048,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; vista oblicua, sin defectos visibles"
+IMG_5317.HEIC,IMG_5317.HEIC,NO_UTILIZABLE,alta,M048,Sin clasificar,,excluir,,0,,sin clasificar; foto movida/desenfocada
+IMG_5318.HEIC,IMG_5318.HEIC,BUENO,media,M048,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; vista oblicua, sin defectos visibles"
+IMG_5319.HEIC,IMG_5319.HEIC,BUENO,media,M048,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; vista oblicua, sin defectos visibles"
+IMG_5320.HEIC,IMG_5320.HEIC,DUDOSO,baja,M048,Sin clasificar,,revisar,,0,,"sin clasificar; vista oblicua; posible pequena rebaba en el extremo junto a la hoja (abajo a la derecha), no confirmada"
+IMG_5321.HEIC,IMG_5321.HEIC,DUDOSO,baja,M048,Sin clasificar,,revisar,,0,,"sin clasificar; vista oblicua; posible pequena rebaba en el extremo junto a la hoja (abajo a la derecha), no confirmada"
+IMG_5322.HEIC,IMG_5322.HEIC,DUDOSO,baja,M048,Sin clasificar,,revisar,,0,,"sin clasificar; vista oblicua; posible pequena rebaba en el extremo junto a la hoja (abajo a la derecha), no confirmada"
+IMG_5323.HEIC,IMG_5323.HEIC,DUDOSO,baja,M048,Sin clasificar,,revisar,,0,,"sin clasificar; vista oblicua; posible pequena rebaba en el extremo junto a la hoja (abajo a la derecha), no confirmada"
+IMG_5324.HEIC,IMG_5324.HEIC,DUDOSO,baja,M048,Sin clasificar,,revisar,,0,,"sin clasificar; vista del lomo; marcas/raspaduras en el extremo superior, no confirmadas como defecto"
+IMG_5325.HEIC,IMG_5325.HEIC,DUDOSO,baja,M048,Sin clasificar,,revisar,,0,,"sin clasificar; vista del lomo con marcas claras en el extremo junto a la hoja (posible desgarro o rebaba), no confirmado"
+IMG_5326.HEIC,IMG_5326.HEIC,DUDOSO,baja,M048,Sin clasificar,,revisar,,0,,"sin clasificar; vista del lomo con marcas claras en el extremo junto a la hoja (posible desgarro o rebaba), no confirmado"
+IMG_5327.HEIC,IMG_5327.HEIC,BUENO,alta,M049,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5328.HEIC,IMG_5328.HEIC,BUENO,alta,M049,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5329.HEIC,IMG_5329.HEIC,BUENO,alta,M049,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5330.HEIC,IMG_5330.HEIC,BUENO,alta,M049,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5331.HEIC,IMG_5331.HEIC,BUENO,alta,M049,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5332.HEIC,IMG_5332.HEIC,BUENO,alta,M049,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5333.HEIC,IMG_5333.HEIC,BUENO,alta,M049,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5334.HEIC,IMG_5334.HEIC,BUENO,alta,M049,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5335.HEIC,IMG_5335.HEIC,BUENO,alta,M049,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5336.HEIC,IMG_5336.HEIC,BUENO,alta,M049,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha texturizada sin defectos visibles
+IMG_5337.HEIC,IMG_5337.HEIC,MAL_DESBARBADO,media,M050,Sin clasificar,,entrenar_positivo,train,1,0 0.6039 0.7249 0.1386 0.1281,sin clasificar; modelo granulado: espiga de rebaba en el borde inferior junto a la hoja
+IMG_5338.HEIC,IMG_5338.HEIC,MAL_DESBARBADO,media,M050,Sin clasificar,,entrenar_positivo,train,1,0 0.6260 0.7293 0.1311 0.1257,sin clasificar; modelo granulado: espiga de rebaba en el borde inferior junto a la hoja
+IMG_5339.HEIC,IMG_5339.HEIC,MAL_DESBARBADO,media,M050,Sin clasificar,,entrenar_positivo,train,1,0 0.6203 0.5871 0.1694 0.1418,sin clasificar; misma pieza que 5337: espiga de rebaba en el borde inferior derecho junto a la hoja
+IMG_5340.HEIC,IMG_5340.HEIC,MAL_DESBARBADO,media,M050,Sin clasificar,,entrenar_positivo,train,1,0 0.6398 0.5621 0.1747 0.1411,sin clasificar; misma pieza que 5337: espiga de rebaba en el borde inferior derecho junto a la hoja
+IMG_5341.HEIC,IMG_5341.HEIC,MAL_DESBARBADO,media,M050,Sin clasificar,,entrenar_positivo,train,1,0 0.7314 0.6026 0.1860 0.1423,sin clasificar; misma pieza que 5337: espiga de rebaba en el borde inferior derecho junto a la hoja
+IMG_5342.HEIC,IMG_5342.HEIC,MAL_DESBARBADO,media,M050,Sin clasificar,,entrenar_positivo,train,1,0 0.7568 0.5888 0.1865 0.1395,sin clasificar; misma pieza que 5337: espiga de rebaba en el borde inferior derecho junto a la hoja
+IMG_5343.HEIC,IMG_5343.HEIC,MAL_DESBARBADO,media,M050,Sin clasificar,,entrenar_positivo,train,1,0 0.8099 0.5374 0.1906 0.1383,sin clasificar; misma pieza que 5337: espiga de rebaba en el borde inferior derecho junto a la hoja
+IMG_5344.HEIC,IMG_5344.HEIC,MAL_DESBARBADO,media,M050,Sin clasificar,,entrenar_positivo,train,1,0 0.8577 0.4939 0.1887 0.1342,sin clasificar; misma pieza que 5337: espiga de rebaba en el borde inferior derecho junto a la hoja
+IMG_5345.HEIC,IMG_5345.HEIC,MAL_DESBARBADO,media,M050,Sin clasificar,,entrenar_positivo,train,1,0 0.5587 0.8795 0.1350 0.1938,sin clasificar; misma pieza que 5337: espiga de rebaba en el borde inferior derecho junto a la hoja
+IMG_5346.HEIC,IMG_5346.HEIC,MAL_DESBARBADO,media,M050,Sin clasificar,,entrenar_positivo,train,1,0 0.5851 0.8755 0.1238 0.1820,sin clasificar; misma pieza que 5337: espiga de rebaba en el borde inferior derecho junto a la hoja
+IMG_5347.HEIC,IMG_5347.HEIC,MAL_DESBARBADO,media,M050,Sin clasificar,,entrenar_positivo,train,1,0 0.5746 0.8786 0.1122 0.1684,sin clasificar; misma pieza que 5337: espiga de rebaba en el borde inferior derecho junto a la hoja
+IMG_5348.HEIC,IMG_5348.HEIC,MAL_DESBARBADO,media,M050,Sin clasificar,,entrenar_positivo,train,1,0 0.6415 0.8041 0.0990 0.1489,sin clasificar; misma pieza que 5337: espiga de rebaba en el borde inferior derecho junto a la hoja
+IMG_5349.HEIC,IMG_5349.HEIC,MAL_DESBARBADO,media,M050,Sin clasificar,,entrenar_positivo,train,1,0 0.7113 0.8142 0.1145 0.1711,sin clasificar; misma pieza que 5337: espiga de rebaba en el borde inferior derecho junto a la hoja
+IMG_5350.HEIC,IMG_5350.HEIC,MAL_DESBARBADO,baja,M050,Sin clasificar,,revisar_sin_caja,,0,,"sin clasificar; misma pieza que 5337: espiga de rebaba en el borde inferior derecho junto a la hoja; la espiga no se ve en esta toma, sin caja"
+IMG_5351.HEIC,IMG_5351.HEIC,MAL_DESBARBADO,baja,M050,Sin clasificar,,revisar_sin_caja,,0,,"sin clasificar; misma pieza que 5337: espiga de rebaba en el borde inferior derecho junto a la hoja; la espiga no se ve en esta toma, sin caja"
+IMG_5352.HEIC,IMG_5352.HEIC,MAL_DESBARBADO,baja,M050,Sin clasificar,,revisar_sin_caja,,0,,"sin clasificar; misma pieza que 5337: espiga de rebaba en el borde inferior derecho junto a la hoja; la espiga no se ve en esta toma, sin caja"
+IMG_5353.HEIC,IMG_5353.HEIC,DUDOSO,baja,M050,Sin clasificar,,revisar,,0,,sin clasificar; agujero limpio; pequena irregularidad en el borde inferior derecho junto a la hoja
+IMG_5354.HEIC,IMG_5354.HEIC,MAL_INYECTADO,media,M051,Sin clasificar,,entrenar_positivo,train,1,0 0.5125 0.3667 0.1246 0.1124,sin clasificar; modelo granulado: grietas/desgarros en estrella en el borde superior del agujero
+IMG_5355.HEIC,IMG_5355.HEIC,MAL_INYECTADO,media,M051,Sin clasificar,,entrenar_positivo,train,1,0 0.5450 0.3169 0.1256 0.1152,sin clasificar; modelo granulado: grietas/desgarros en estrella en el borde superior del agujero
+IMG_5356.HEIC,IMG_5356.HEIC,MAL_INYECTADO,media,M051,Sin clasificar,,entrenar_positivo,train,1,0 0.5764 0.3334 0.1342 0.1249,sin clasificar; modelo granulado: grietas/desgarros en estrella en el borde superior del agujero
+IMG_5357.HEIC,IMG_5357.HEIC,MAL_INYECTADO,media,M051,Sin clasificar,,entrenar_positivo,train,1,0 0.5963 0.3549 0.1475 0.1307,sin clasificar; modelo granulado: grietas/desgarros en estrella en el borde superior del agujero
+IMG_5358.HEIC,IMG_5358.HEIC,MAL_INYECTADO,media,M051,Sin clasificar,,entrenar_positivo,train,1,0 0.6435 0.3737 0.1664 0.1387,sin clasificar; modelo granulado: grietas/desgarros en estrella en el borde superior del agujero
+IMG_5359.HEIC,IMG_5359.HEIC,MAL_INYECTADO,media,M051,Sin clasificar,,entrenar_positivo,train,1,0 0.6250 0.3728 0.1854 0.1476,sin clasificar; modelo granulado: grietas/desgarros en estrella en el borde superior del agujero
+IMG_5360.HEIC,IMG_5360.HEIC,MAL_INYECTADO,media,M051,Sin clasificar,,entrenar_positivo,train,1,0 0.3803 0.4263 0.1477 0.1915,sin clasificar; modelo granulado: grietas/desgarros en estrella en el borde superior del agujero
+IMG_5361.HEIC,IMG_5361.HEIC,MAL_INYECTADO,media,M051,Sin clasificar,,entrenar_positivo,train,1,0 0.3812 0.4110 0.1442 0.1917,sin clasificar; modelo granulado: grietas/desgarros en estrella en el borde superior del agujero
+IMG_5362.HEIC,IMG_5362.HEIC,MAL_INYECTADO,media,M051,Sin clasificar,,entrenar_positivo,train,1,0 0.3898 0.3882 0.1378 0.1887,sin clasificar; modelo granulado: grietas/desgarros en estrella en el borde superior del agujero
+IMG_5363.HEIC,IMG_5363.HEIC,MAL_INYECTADO,media,M051,Sin clasificar,,entrenar_positivo,train,1,0 0.4183 0.3710 0.1284 0.1805,sin clasificar; modelo granulado: grietas/desgarros en estrella en el borde superior del agujero
+IMG_5364.HEIC,IMG_5364.HEIC,MAL_INYECTADO,media,M051,Sin clasificar,,entrenar_positivo,train,1,0 0.4431 0.3129 0.1181 0.1729,sin clasificar; modelo granulado: grietas/desgarros en estrella en el borde superior del agujero
+IMG_5365.HEIC,IMG_5365.HEIC,MAL_INYECTADO,media,M051,Sin clasificar,,entrenar_positivo,train,1,0 0.4835 0.3418 0.1043 0.1563,sin clasificar; modelo granulado: grietas/desgarros en estrella en el borde superior del agujero
+IMG_5366.HEIC,IMG_5366.HEIC,MAL_INYECTADO,media,M051,Sin clasificar,,entrenar_positivo,train,1,0 0.4941 0.3609 0.0922 0.1405,sin clasificar; modelo granulado: grietas/desgarros en estrella en el borde superior del agujero
+IMG_5367.HEIC,IMG_5367.HEIC,MAL_INYECTADO,media,M052,Sin clasificar,,entrenar_positivo,train,1,0 0.5543 0.3564 0.1100 0.1554,sin clasificar; modelo granulado: grieta/desgarro en el borde superior del agujero
+IMG_5368.HEIC,IMG_5368.HEIC,MAL_INYECTADO,media,M052,Sin clasificar,,entrenar_positivo,train,1,0 0.6078 0.3970 0.1235 0.1701,sin clasificar; modelo granulado: grieta/desgarro en el borde superior del agujero
+IMG_5369.HEIC,IMG_5369.HEIC,MAL_INYECTADO,media,M052,Sin clasificar,,entrenar_positivo,train,1,0 0.4775 0.3383 0.1806 0.1337,sin clasificar; modelo granulado: grieta/desgarro en el borde superior del agujero
+IMG_5370.HEIC,IMG_5370.HEIC,MAL_INYECTADO,media,M052,Sin clasificar,,entrenar_positivo,train,1,0 0.4866 0.3302 0.1775 0.1339,sin clasificar; modelo granulado: grieta/desgarro en el borde superior del agujero
+IMG_5371.HEIC,IMG_5371.HEIC,MAL_INYECTADO,media,M052,Sin clasificar,,entrenar_positivo,train,1,0 0.5253 0.3620 0.1735 0.1366,sin clasificar; modelo granulado: grieta/desgarro en el borde superior del agujero
+IMG_5372.HEIC,IMG_5372.HEIC,MAL_INYECTADO,media,M052,Sin clasificar,,entrenar_positivo,train,1,0 0.4893 0.3513 0.1583 0.1281,sin clasificar; modelo granulado: grieta/desgarro en el borde superior del agujero
+IMG_5373.HEIC,IMG_5373.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos visibles (pequena marca en la esquina superior junto a la hoja, probablemente normal)"
+IMG_5374.HEIC,IMG_5374.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos visibles (pequena marca en la esquina superior junto a la hoja, probablemente normal)"
+IMG_5375.HEIC,IMG_5375.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos visibles (pequena marca en la esquina superior junto a la hoja, probablemente normal)"
+IMG_5376.HEIC,IMG_5376.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos visibles (pequena marca en la esquina superior junto a la hoja, probablemente normal)"
+IMG_5377.HEIC,IMG_5377.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos visibles (pequena marca en la esquina superior junto a la hoja, probablemente normal)"
+IMG_5378.HEIC,IMG_5378.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos visibles (pequena marca en la esquina superior junto a la hoja, probablemente normal)"
+IMG_5379.HEIC,IMG_5379.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos visibles (pequena marca en la esquina superior junto a la hoja, probablemente normal)"
+IMG_5380.HEIC,IMG_5380.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos visibles (pequena marca en la esquina superior junto a la hoja, probablemente normal)"
+IMG_5381.HEIC,IMG_5381.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos claros; pequenos puntos en la curva interior del pomo, probablemente textura normal"
+IMG_5382.HEIC,IMG_5382.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos claros; pequenos puntos en la curva interior del pomo, probablemente textura normal"
+IMG_5383.HEIC,IMG_5383.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos claros; pequenos puntos en la curva interior del pomo, probablemente textura normal"
+IMG_5384.HEIC,IMG_5384.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos claros; pequenos puntos en la curva interior del pomo, probablemente textura normal"
+IMG_5385.HEIC,IMG_5385.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos claros; pequenos puntos en la curva interior del pomo, probablemente textura normal"
+IMG_5386.HEIC,IMG_5386.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos claros; pequenos puntos en la curva interior del pomo, probablemente textura normal"
+IMG_5387.HEIC,IMG_5387.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos claros; pequenos puntos en la curva interior del pomo, probablemente textura normal; foto algo desenfocada"
+IMG_5388.HEIC,IMG_5388.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos claros; pequenos puntos en la curva interior del pomo, probablemente textura normal"
+IMG_5389.HEIC,IMG_5389.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos claros; pequenos puntos en la curva interior del pomo, probablemente textura normal"
+IMG_5390.HEIC,IMG_5390.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos claros; pequenos puntos en la curva interior del pomo, probablemente textura normal"
+IMG_5391.HEIC,IMG_5391.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos claros; pequenos puntos en la curva interior del pomo, probablemente textura normal"
+IMG_5392.HEIC,IMG_5392.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos claros; pequenos puntos en la curva interior del pomo, probablemente textura normal; foto algo desenfocada"
+IMG_5393.HEIC,IMG_5393.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos claros; pequenos puntos en la curva interior del pomo, probablemente textura normal"
+IMG_5394.HEIC,IMG_5394.HEIC,BUENO,media,M053,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo granulado sin defectos claros; pequenos puntos en la curva interior del pomo, probablemente textura normal"
+IMG_5395.HEIC,IMG_5395.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado; linea de puntitos bajo el logo (parecida a M031: posible linea de flujo o rayon); sin otros defectos
+IMG_5396.HEIC,IMG_5396.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado; linea de puntitos bajo el logo (parecida a M031: posible linea de flujo o rayon); sin otros defectos
+IMG_5397.HEIC,IMG_5397.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado; linea de puntitos bajo el logo (parecida a M031: posible linea de flujo o rayon); sin otros defectos
+IMG_5398.HEIC,IMG_5398.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado; linea de puntitos bajo el logo (parecida a M031: posible linea de flujo o rayon); sin otros defectos
+IMG_5399.HEIC,IMG_5399.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado; linea de puntitos bajo el logo (parecida a M031: posible linea de flujo o rayon); sin otros defectos
+IMG_5400.HEIC,IMG_5400.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado; linea de puntitos bajo el logo (parecida a M031: posible linea de flujo o rayon); sin otros defectos
+IMG_5401.HEIC,IMG_5401.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado; linea de puntitos bajo el logo (parecida a M031: posible linea de flujo o rayon); sin otros defectos
+IMG_5402.HEIC,IMG_5402.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado; linea de puntitos bajo el logo (parecida a M031: posible linea de flujo o rayon); sin otros defectos
+IMG_5403.HEIC,IMG_5403.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado; linea de puntitos bajo el logo (parecida a M031: posible linea de flujo o rayon); sin otros defectos
+IMG_5404.HEIC,IMG_5404.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado; linea de puntitos bajo el logo (parecida a M031: posible linea de flujo o rayon); sin otros defectos
+IMG_5405.HEIC,IMG_5405.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado; linea de puntitos bajo el logo (parecida a M031: posible linea de flujo o rayon); sin otros defectos
+IMG_5406.HEIC,IMG_5406.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado; linea de puntitos bajo el logo (parecida a M031: posible linea de flujo o rayon); sin otros defectos
+IMG_5407.HEIC,IMG_5407.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado; linea de puntitos bajo el logo (parecida a M031: posible linea de flujo o rayon); sin otros defectos
+IMG_5408.HEIC,IMG_5408.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; modelo granulado; linea de puntitos bajo el logo (parecida a M031: posible linea de flujo o rayon); sin otros defectos
+IMG_5409.HEIC,IMG_5409.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; linea de puntitos bajo el logo como 5395-5408
+IMG_5410.HEIC,IMG_5410.HEIC,DUDOSO,baja,M054,Sin clasificar,,revisar,,0,,sin clasificar; linea de puntitos bajo el logo como 5395-5408
+IMG_5411.HEIC,IMG_5411.HEIC,NO_UTILIZABLE,alta,M054,Sin clasificar,,excluir,,0,,foto movida/desenfocada
+IMG_5412.HEIC,IMG_5412.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; cacha ROJA con remaches centrados, sin defectos visibles (modelo distinto al resto)"
+IMG_5413.HEIC,IMG_5413.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; cacha ROJA con remaches centrados, sin defectos visibles (modelo distinto al resto)"
+IMG_5414.HEIC,IMG_5414.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; cacha ROJA con remaches centrados, sin defectos visibles (modelo distinto al resto)"
+IMG_5415.HEIC,IMG_5415.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; cacha ROJA con remaches centrados, sin defectos visibles (modelo distinto al resto)"
+IMG_5416.HEIC,IMG_5416.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; cacha ROJA con remaches centrados, sin defectos visibles (modelo distinto al resto)"
+IMG_5417.HEIC,IMG_5417.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; cacha ROJA con remaches centrados, sin defectos visibles (modelo distinto al resto)"
+IMG_5418.HEIC,IMG_5418.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; cacha ROJA con remaches centrados, sin defectos visibles (modelo distinto al resto)"
+IMG_5419.HEIC,IMG_5419.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; cacha ROJA con remaches centrados, sin defectos visibles (modelo distinto al resto)"
+IMG_5420.HEIC,IMG_5420.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; cacha ROJA con remaches centrados, sin defectos visibles (modelo distinto al resto)"
+IMG_5421.HEIC,IMG_5421.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; cacha ROJA con remaches centrados, sin defectos visibles (modelo distinto al resto)"
+IMG_5422.HEIC,IMG_5422.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; cacha ROJA con remaches centrados, sin defectos visibles (modelo distinto al resto)"
+IMG_5423.HEIC,IMG_5423.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; sin defectos visibles
+IMG_5424.HEIC,IMG_5424.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; sin defectos visibles
+IMG_5425.HEIC,IMG_5425.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; sin defectos visibles
+IMG_5426.HEIC,IMG_5426.HEIC,BUENO,media,M055,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; foto algo desenfocada; sin defectos visibles
+IMG_5427.HEIC,IMG_5427.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; sin defectos visibles
+IMG_5428.HEIC,IMG_5428.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; sin defectos visibles
+IMG_5429.HEIC,IMG_5429.HEIC,BUENO,media,M055,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; foto algo desenfocada; sin defectos visibles
+IMG_5430.HEIC,IMG_5430.HEIC,BUENO,media,M055,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; foto algo desenfocada; sin defectos visibles
+IMG_5431.HEIC,IMG_5431.HEIC,BUENO,media,M055,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; foto algo desenfocada; sin defectos visibles
+IMG_5432.HEIC,IMG_5432.HEIC,BUENO,alta,M055,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; sin defectos visibles
+IMG_5433.HEIC,IMG_5433.HEIC,BUENO,media,M056,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; cacha roja; pequena punta en el borde superior junto a la hoja (posible resto de inyeccion), sin otros defectos"
+IMG_5434.HEIC,IMG_5434.HEIC,BUENO,media,M056,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; cacha roja; pequena punta en el borde superior junto a la hoja (posible resto de inyeccion), sin otros defectos"
+IMG_5435.HEIC,IMG_5435.HEIC,BUENO,media,M056,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; cacha roja; pequena punta en el borde superior junto a la hoja (posible resto de inyeccion), sin otros defectos"
+IMG_5436.HEIC,IMG_5436.HEIC,BUENO,media,M056,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; cacha roja; pequena punta en el borde superior junto a la hoja (posible resto de inyeccion), sin otros defectos"
+IMG_5437.HEIC,IMG_5437.HEIC,BUENO,alta,M056,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; sin defectos visibles
+IMG_5438.HEIC,IMG_5438.HEIC,BUENO,alta,M056,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; sin defectos visibles
+IMG_5439.HEIC,IMG_5439.HEIC,BUENO,alta,M056,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; sin defectos visibles
+IMG_5440.HEIC,IMG_5440.HEIC,BUENO,media,M056,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; dedo visible en la esquina; sin defectos visibles
+IMG_5441.HEIC,IMG_5441.HEIC,BUENO,alta,M056,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; sin defectos visibles
+IMG_5442.HEIC,IMG_5442.HEIC,BUENO,alta,M056,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; sin defectos visibles
+IMG_5443.HEIC,IMG_5443.HEIC,BUENO,alta,M056,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; sin defectos visibles
+IMG_5444.HEIC,IMG_5444.HEIC,BUENO,media,M056,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; foto algo desenfocada; sin defectos visibles
+IMG_5445.HEIC,IMG_5445.HEIC,BUENO,alta,M056,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; sin defectos visibles
+IMG_5446.HEIC,IMG_5446.HEIC,BUENO,media,M056,Sin clasificar,,entrenar_negativo,train,0,,sin clasificar; cacha roja; dedo visible en la esquina; sin defectos visibles
+IMG_5447.HEIC,IMG_5447.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5448.HEIC,IMG_5448.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5449.HEIC,IMG_5449.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5450.HEIC,IMG_5450.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5451.HEIC,IMG_5451.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5452.HEIC,IMG_5452.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5453.HEIC,IMG_5453.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5454.HEIC,IMG_5454.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5455.HEIC,IMG_5455.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5456.HEIC,IMG_5456.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5457.HEIC,IMG_5457.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5458.HEIC,IMG_5458.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5459.HEIC,IMG_5459.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5460.HEIC,IMG_5460.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5461.HEIC,IMG_5461.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5462.HEIC,IMG_5462.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5463.HEIC,IMG_5463.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5464.HEIC,IMG_5464.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5465.HEIC,IMG_5465.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5466.HEIC,IMG_5466.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5467.HEIC,IMG_5467.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5468.HEIC,IMG_5468.HEIC,BUENO,alta,M057,Sin clasificar,,entrenar_negativo,train,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5469.HEIC,IMG_5469.HEIC,BUENO,alta,M058,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5470.HEIC,IMG_5470.HEIC,BUENO,alta,M058,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5471.HEIC,IMG_5471.HEIC,BUENO,alta,M058,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5472.HEIC,IMG_5472.HEIC,BUENO,alta,M058,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5473.HEIC,IMG_5473.HEIC,BUENO,alta,M058,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5474.HEIC,IMG_5474.HEIC,BUENO,alta,M058,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5475.HEIC,IMG_5475.HEIC,BUENO,alta,M058,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5476.HEIC,IMG_5476.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5477.HEIC,IMG_5477.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5478.HEIC,IMG_5478.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5479.HEIC,IMG_5479.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5480.HEIC,IMG_5480.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5481.HEIC,IMG_5481.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5482.HEIC,IMG_5482.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5483.HEIC,IMG_5483.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5484.HEIC,IMG_5484.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5485.HEIC,IMG_5485.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5486.HEIC,IMG_5486.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5487.HEIC,IMG_5487.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5488.HEIC,IMG_5488.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5489.HEIC,IMG_5489.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5490.HEIC,IMG_5490.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"
+IMG_5491.HEIC,IMG_5491.HEIC,BUENO,alta,M059,Sin clasificar,,entrenar_negativo,val,0,,"sin clasificar; modelo negro con remaches centrados, sin defectos visibles"

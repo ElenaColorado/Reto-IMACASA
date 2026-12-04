@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 
 from fastapi import Depends, FastAPI, File, HTTPException, UploadFile
 from fastapi.security import HTTPBasic, HTTPBasicCredentials
-from PIL import Image, UnidentifiedImageError
+from PIL import Image, ImageOps, UnidentifiedImageError
 
 from model.loader import get_predictor, load_model_card
 
@@ -54,7 +54,7 @@ def info():
 async def predict(file: UploadFile = File(...)):
     raw = await file.read()
     try:
-        img = Image.open(io.BytesIO(raw)).convert("RGB")
+        img = ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert("RGB")
     except (UnidentifiedImageError, OSError):
         raise HTTPException(400, "El archivo no es una imagen válida")
 

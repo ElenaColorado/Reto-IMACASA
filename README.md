@@ -1,4 +1,4 @@
-﻿## Servicio de inferencia PC12 (Entrega 2)
+## Servicio de inferencia PC12 (Entrega 2)
 
 API de inspección de machetes (estación PC12 Inyectado). Contratos en `docs/contratos.md`.
 
@@ -32,3 +32,12 @@ npm run dev
 
 La interfaz de desarrollo se abre en `http://localhost:5173` y redirige `/api` a `http://localhost:8000`.
 
+<!-- PC12-MODEL-START -->
+## Modelo PC12: modalidad B (human-v1)
+
+- [Modelo, experimentos, métricas y limitaciones](docs/modelo_vision.md)
+- [Estimación de datos para producción](docs/estimacion_datos.md)
+- [Evidencias de evaluación](docs/evidencia_pc12/)
+- YOLO11n ONNX, 960 px, umbral 0.20. Demo local verificada, **no apto para producción**: test provisional 54.76% accuracy, 20.83% precisión de imagen y 0% recall de cajas.
+- Requiere `model/weights/model.onnx` por DVC o transferencia autorizada y `PREDICTOR=real`. No incluir secretos en Git. Estado del túnel, DVC y CI/CD: verificar con responsables del equipo.
+<!-- PC12-MODEL-END -->

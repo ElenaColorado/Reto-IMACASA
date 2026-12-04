@@ -1,0 +1,11 @@
+# IMACASA - Estacion PC12 Inyectado
+# Modalidad B: deteccion y localizacion
+
+train: processed/images/train
+val: processed/images/val
+test: processed/images/test
+
+nc: 1
+
+names:
+  0: defecto
