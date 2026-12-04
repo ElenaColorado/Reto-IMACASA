@@ -1,6 +1,6 @@
 import { FormEvent, useMemo, useRef, useState } from "react";
 import {
-  Activity, AlertTriangle, ArrowRight, Bell, Box, Camera, Check, CheckCircle2, ChevronDown,
+  Activity, AlertTriangle, ArrowRight, Box, Camera, Check, CheckCircle2, ChevronDown,
   CircleHelp, Clock3, Eye, EyeOff, Filter, Gauge, History, LayoutDashboard, LogOut, Menu,
   MoreHorizontal, Search, ShieldCheck, Sparkles, Upload, UserRound, X, XCircle,
 } from "lucide-react";
@@ -253,10 +253,6 @@ function Header({
         <div className="live-pill">
           <i /> Sistema en línea
         </div>
-        <button className="notification">
-          <Bell size={20} />
-          <span>3</span>
-        </button>
         <button className="logout-button" onClick={onLogout} title="Cerrar sesión">
           <LogOut size={19} />
         </button>
