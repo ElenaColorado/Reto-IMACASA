@@ -39,3 +39,30 @@ pip install -r requirements.txt -r requirements-dev.txt
 ruff check .
 pytest -q
 ```
+
+### Reproducir desde cero
+
+1. Clonar el repositorio y entrar a la carpeta.
+2. Copiar `.env.example` a `.env` y llenar los valores (`API_USER`, `API_PASS`, `PREDICTOR=real`, y los de ngrok si se usa el túnel). El `.env` no se sube a git.
+3. Obtener el modelo `model/weights/model.onnx` (no está en git):
+   - **Con DVC:** `pip install -r mlops/requirements.txt`, configurar el remoto compartido en tu máquina como indica [docs/versionado.md](docs/versionado.md) (`dvc remote add --local -d pc12 "<ruta a PC12-DVC-remote>"`) y correr `dvc pull`.
+   - **O** pedir el archivo al equipo por transferencia autorizada. En ambos casos su SHA256 debe coincidir con `model/model_card.json`.
+4. Levantar el servicio: `docker compose up --build -d`.
+5. Probar: `.\scripts\smoke_test.ps1` (PowerShell) o `bash scripts/smoke_test.sh http://127.0.0.1:8000 usuario:clave`.
+
+La primera petición tarda unos 10 s (carga del modelo); las siguientes, cerca de 0,4 s. Conviene enviar una petición de calentamiento antes de una demostración.
+
+### MLOps
+
+- [CI (GitHub Actions)](docs/ci.md) · [Versionado con DVC y MLflow](docs/versionado.md) · [Política de reentrenamiento, promoción y monitoreo](docs/retrain_policy.md) · [Trazabilidad de un veredicto](docs/trazabilidad.md) · [Evidencias](docs/evidencia_mlops/)
+
+```powershell
+pip install -r requirements.txt -r requirements-dev.txt -r mlops/requirements.txt
+python -m mlops.promote --challenger model/model_card.json --solo-compuerta      # compuerta de promoción
+python -m mlops.monitor --log logs/predictions.jsonl                              # monitoreo del log
+python -m mlops.trazar --log logs/predictions.jsonl --ultima                      # trazabilidad
+```
+
+Los umbrales de promoción y monitoreo son propuestas pendientes de aprobación de QA.
+
+*Herramientas de apoyo: se utilizó Claude Code para revisar errores, corregir código y estructurar archivos.*
