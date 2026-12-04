@@ -22,7 +22,7 @@
     "data_version": "session-sha256:7cf2f18e32d9448051a18a3475c1c9c8ccdd21c429bfeb3a715a4aab8c74d4fb",
     "model_sha256": "d50b9db3684144e2c14e3ed7b6ad7baaea5dac64054803e547d9d6c6273cf557",
     "dvc_md5": "9d31a3c3d252180a85a0d4eb53b42ec3",
-    "git_commit": "2b82e853396cdc11483a4ad2c9b320d64f49910d",
+    "git_commit": "7c34f3399f921409c2eede3bb12f3ef20b73e710",
     "git_branch": "feat/mlops",
     "retroactivo": "true",
     "estado": "prototipo – no apto para producción",
