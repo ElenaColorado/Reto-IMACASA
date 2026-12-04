@@ -1,0 +1,8 @@
+# Pegar dentro de "services:" en docker-compose.yml (lo mantiene Juan Pablo)
+  ui:
+    build: ./ui
+    ports:
+      - "8501:80"
+    depends_on:
+      - api
+    restart: unless-stopped

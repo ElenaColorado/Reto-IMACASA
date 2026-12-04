@@ -20,6 +20,20 @@ Para desarrollo sin Docker: `uvicorn service.app:app --env-file .env --port 8001
 
 `PREDICTOR=dummy` usa un predictor falso (decide por brillo); `PREDICTOR=real` carga el modelo entregado por el equipo de modelo.
 
+### Interfaz (UI)
+
+- Con Docker: abre `http://localhost:8501`.
+- El inicio de sesión usa las credenciales `API_USER` y `API_PASS` configuradas en `.env`.
+- Desarrollo local:
+
+```powershell
+cd ui
+npm install
+npm run dev
+```
+
+La interfaz de desarrollo se abre en `http://localhost:5173` y redirige `/api` a `http://localhost:8000`.
+
 <!-- PC12-MODEL-START -->
 ## Modelo PC12: modalidad B (human-v1)
 
